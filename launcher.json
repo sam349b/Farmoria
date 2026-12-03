@@ -1,0 +1,41 @@
+{
+  "clientId": "",
+  "launcherVersion": "1.0.0",
+  "message": null,
+  "news": [
+    {
+      "title": "Terre fertile nouvelle génération",
+      "date": "04/12/2026",
+      "tag": "farm",
+      "text": "Toutes les houes du mod créent maintenant un vrai bloc de terre fertile : pas besoin d'eau, jamais piétinée, et tes cultures poussent ×1,5."
+    },
+    {
+      "title": "La Farmland devient un vrai monde",
+      "date": "03/12/2026",
+      "tag": "monde",
+      "text": "Collines, forêts et rivières remplacent la plaine plate. Plus aucun minerai, des spawners plus rares et des villages abandonnés cachant des spawners de sorcières."
+    },
+    {
+      "title": "5 quêtes du jour + 1 quête de la semaine",
+      "date": "02/12/2026",
+      "tag": "quete",
+      "text": "Ouvre l'onglet Quêtes de ton inventaire : 5 quêtes par jour, une grosse quête hebdo, et le Maître des quêtes avec ses livraisons."
+    },
+    {
+      "title": "La Pioche Ascendante",
+      "date": "01/12/2026",
+      "tag": "mine",
+      "text": "Une pioche qui monte du niveau 1 au niveau 50 en minant. Dès le niveau 30, elle casse les blocs en un seul coup."
+    }
+  ],
+  "modVersion": "2.1.0",
+  "mods": [
+    {
+      "file": "Farmoria.jar",
+      "url": "https://raw.githubusercontent.com/sam349b/farmoria/main/Farmoria.jar",
+      "sha1": "70cf4e40ba14e8468c88516ae4d021daa9693bbf",
+      "size": 758995
+    }
+  ],
+  "launcherSha1": "80c248aaad07e3a2dbb87b7a907906d4b07ac497"
+}
