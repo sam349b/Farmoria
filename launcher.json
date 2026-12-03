@@ -1,6 +1,6 @@
 {
   "clientId": "",
-  "launcherVersion": "1.0.0",
+  "launcherVersion": "1.0.1",
   "message": null,
   "news": [
     {
@@ -37,5 +37,5 @@
       "size": 758995
     }
   ],
-  "launcherSha1": "c3eeb89ba0ee8c23490bbaec4d597f4e50a482b0"
+  "launcherSha1": "39d23285ae5eb32eaf65bfafeb7bbefbe1096194"
 }
