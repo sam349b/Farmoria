@@ -4,6 +4,12 @@
   "message": null,
   "news": [
     {
+      "title": "Market, RTP et nouveau spawn",
+      "date": "04/12/2026",
+      "tag": "MAJ",
+      "text": "Vends tes objets aux autres joueurs avec /market, explore avec /rtp (5 fois max) et découvre les PNJ de quêtes du Royaume du Soleil Levant."
+    },
+    {
       "title": "Terre fertile nouvelle génération",
       "date": "04/12/2026",
       "tag": "farm",
@@ -33,8 +39,8 @@
     {
       "file": "Farmoria.jar",
       "url": "https://raw.githubusercontent.com/sam349b/farmoria/main/Farmoria.jar",
-      "sha1": "676a48115617a3047946d7c4b12dcd7ec83e305c",
-      "size": 774447
+      "sha1": "7126fdc3fb1f9b9f8b2198e9bee974b77a8bfdf1",
+      "size": 822213
     }
   ],
   "launcherSha1": "0b9307bf305e6b9d8e2f679c990c7183142734c8",
