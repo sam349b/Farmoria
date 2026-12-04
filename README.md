@@ -24,6 +24,11 @@ Ce dépôt contient le mod et le **Farmoria Launcher**, qui l'installe et le gar
 
 ![Réglages](images/reglages.png)
 
+## Guides
+
+- [Guide complet de Farmoria (PDF)](guide/Guide-Farmoria.pdf)
+- [Démarrer sur Farmoria (PDF)](guide/Demarrer-sur-Farmoria.pdf)
+
 ## Installation (Windows)
 
 1. Télécharge [`launcher/Farmoria-Installeur.zip`](launcher/Farmoria-Installeur.zip) et décompresse-le.
