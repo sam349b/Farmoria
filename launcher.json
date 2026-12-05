@@ -47,6 +47,12 @@
       "url": "https://raw.githubusercontent.com/sam349b/farmoria/main/Farmoria.jar",
       "sha1": "9183f49d7a61f5a29fda258447dd81f87e6d7ccf",
       "size": 925277
+    },
+    {
+      "file": "jei_1.8.9-2.28.18.186.jar",
+      "url": "https://raw.githubusercontent.com/sam349b/farmoria/main/mods/jei_1.8.9-2.28.18.186.jar",
+      "sha1": "4f53b577bf6f78f7d1df82327ba15d0add5530bd",
+      "size": 294255
     }
   ],
   "launcherSha1": "8c4969dd488dd489fe08d39d6c712d328006cdd6",
