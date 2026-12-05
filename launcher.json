@@ -1,8 +1,14 @@
 {
   "clientId": "99c47903-3768-4550-b2d5-9fbc7122c308",
-  "launcherVersion": "1.3.1",
+  "launcherVersion": "1.4.0",
   "message": null,
   "news": [
+    {
+      "title": "Connexion par e-mail",
+      "date": "05/12/2026",
+      "tag": "Launcher",
+      "text": "Nouvelle connexion : une page Microsoft s'ouvre et tu entres ton e-mail directement. Le code reste dispo en secours."
+    },
     {
       "title": "Market, RTP et nouveau spawn",
       "date": "04/12/2026",
@@ -43,6 +49,6 @@
       "size": 925277
     }
   ],
-  "launcherSha1": "b17769cb35e1c68c7a8378bcc8691183bf17abb3",
+  "launcherSha1": "8c4969dd488dd489fe08d39d6c712d328006cdd6",
   "server": "farmoria.mine.fun"
 }
