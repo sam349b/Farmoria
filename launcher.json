@@ -1,6 +1,6 @@
 {
   "clientId": "99c47903-3768-4550-b2d5-9fbc7122c308",
-  "launcherVersion": "1.4.1",
+  "launcherVersion": "1.4.2",
   "message": null,
   "news": [
     {
@@ -55,6 +55,6 @@
       "size": 294255
     }
   ],
-  "launcherSha1": "2ede8ed022cab17a7b551d61ab4b9c65e099bb97",
+  "launcherSha1": "e71aa168ffd4d55ea47283dd2414cd039ddca704",
   "server": "farmoria.mine.fun"
 }
