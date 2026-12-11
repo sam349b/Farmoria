@@ -1,6 +1,6 @@
 {
   "clientId": "99c47903-3768-4550-b2d5-9fbc7122c308",
-  "launcherVersion": "1.4.2",
+  "launcherVersion": "1.4.3",
   "message": null,
   "news": [
     {
@@ -45,8 +45,8 @@
     {
       "file": "Farmoria.jar",
       "url": "https://raw.githubusercontent.com/sam349b/farmoria/main/Farmoria.jar",
-      "sha1": "0d19b5e02dcedffab90ead44d9b0dfa36c3735fa",
-      "size": 1001954
+      "sha1": "04e08c508924f37a0dba21d0659f141c9b794171",
+      "size": 1007422
     },
     {
       "file": "jei_1.8.9-2.28.18.186.jar",
@@ -55,6 +55,6 @@
       "size": 294255
     }
   ],
-  "launcherSha1": "e71aa168ffd4d55ea47283dd2414cd039ddca704",
+  "launcherSha1": "09f3fce4ca59d6fd73dce2ee6baed8f9b0370895",
   "server": "farmoria.mine.fun"
 }
