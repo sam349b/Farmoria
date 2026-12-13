@@ -40,13 +40,13 @@
       "text": "Une pioche qui monte du niveau 1 au niveau 50 en minant. Dès le niveau 30, elle casse les blocs en un seul coup."
     }
   ],
-  "modVersion": "2.1.5",
+  "modVersion": "2.1.6",
   "mods": [
     {
       "file": "Farmoria.jar",
       "url": "https://raw.githubusercontent.com/sam349b/farmoria/main/Farmoria.jar",
-      "sha1": "14f0a462915cfcf073d6540e185a927686d68cbc",
-      "size": 1225877
+      "sha1": "4073887e15cd16da3024cc97fa75e08697d82b26",
+      "size": 1226231
     },
     {
       "file": "jei_1.8.9-2.28.18.186.jar",
