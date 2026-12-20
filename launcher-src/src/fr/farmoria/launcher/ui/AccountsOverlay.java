@@ -3,6 +3,7 @@ package fr.farmoria.launcher.ui;
 import fr.farmoria.launcher.Account;
 
 import javax.swing.JComponent;
+import javax.swing.JOptionPane;
 import javax.swing.SwingUtilities;
 import java.awt.Color;
 import java.awt.Cursor;
@@ -22,7 +23,7 @@ class AccountsOverlay extends Overlay {
     private final Map<String, BufferedImage> heads = new HashMap<String, BufferedImage>();
 
     AccountsOverlay(final LauncherFrame frame) {
-        super("Comptes", 440, 150 + Math.min(8, frame.accounts.accounts.size()) * 64);
+        super("Comptes", 440, 206 + Math.min(8, frame.accounts.accounts.size()) * 64);
         this.f = frame;
         final List<Account> list = frame.accounts.accounts;
         int y = 66;
@@ -55,6 +56,29 @@ class AccountsOverlay extends Overlay {
         });
         add.setBounds(24, y + 6, cw - 48, 44);
         card.add(add);
+        Btn off = new Btn("+  Jouer sans compte (pseudo)", Btn.Style.GHOST, new Runnable() {
+            @Override
+            public void run() {
+                String pseudo = JOptionPane.showInputDialog(card,
+                        "Choisis ton pseudo (3 à 16 caractères : lettres, chiffres, _) :",
+                        "Jouer sans compte", JOptionPane.PLAIN_MESSAGE);
+                if (pseudo == null) return;
+                pseudo = pseudo.trim();
+                if (!pseudo.matches("[A-Za-z0-9_]{3,16}")) {
+                    JOptionPane.showMessageDialog(card,
+                            "Pseudo invalide. Utilise 3 à 16 caractères : lettres, chiffres ou _.",
+                            "Pseudo invalide", JOptionPane.WARNING_MESSAGE);
+                    return;
+                }
+                Account a = Account.makeOffline(pseudo);
+                f.accounts.put(a);
+                f.refreshAccount();
+                f.accountChanged();
+                close();
+            }
+        });
+        off.setBounds(24, y + 56, cw - 48, 44);
+        card.add(off);
     }
 
     private class Row extends JComponent {
