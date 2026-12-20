@@ -5,6 +5,7 @@ import fr.farmoria.launcher.MicrosoftAuth;
 import fr.farmoria.launcher.RemoteConfig;
 
 import javax.swing.JComponent;
+import javax.swing.JOptionPane;
 import javax.swing.SwingUtilities;
 import java.awt.Color;
 import java.awt.FontMetrics;
@@ -25,15 +26,16 @@ class LoginOverlay extends Overlay {
     private final Body body = new Body();
     private final Btn main;
     private final Btn alt;
+    private final Btn alt2;
     private final Widgets.Spinner spinner = new Widgets.Spinner();
 
-    private boolean browserMode = true;   // true = page e-mail, false = code
+    private boolean browserMode = false;  // false = code (microsoft.com/link) par défaut, true = page e-mail
     private String authUrl;               // pour « Rouvrir la page »
     private String code, uri, message, error;
     private boolean done;
 
     LoginOverlay(LauncherFrame frame) {
-        super("Connexion Microsoft", 500, 400);
+        super("Connexion", 500, 444);
         this.f = frame;
         setCloseOnScrim(false);
         body.setBounds(28, 60, cw - 56, 228);
@@ -48,8 +50,16 @@ class LoginOverlay extends Overlay {
                 start();
             }
         });
-        alt.setBounds(28, 362, cw - 56, 26);
+        alt.setBounds(28, 358, cw - 56, 24);
         card.add(alt);
+        alt2 = new Btn("Jouer sans compte (pseudo offline)", Btn.Style.LINK, new Runnable() {
+            @Override
+            public void run() {
+                playOffline();
+            }
+        });
+        alt2.setBounds(28, 388, cw - 56, 26);
+        card.add(alt2);
         onClosed(new Runnable() {
             @Override
             public void run() {
@@ -252,6 +262,27 @@ class LoginOverlay extends Overlay {
         } catch (Exception ignored) {
         }
         LauncherFrame.open(uri);
+    }
+
+    /** Connexion hors-ligne : juste un pseudo, sans compte Microsoft (pour un serveur offline-mode comme Farmoria). */
+    private void playOffline() {
+        String pseudo = JOptionPane.showInputDialog(card,
+                "Choisis ton pseudo (3 à 16 caractères : lettres, chiffres, _) :",
+                "Jouer sans compte", JOptionPane.PLAIN_MESSAGE);
+        if (pseudo == null) return;
+        pseudo = pseudo.trim();
+        if (!pseudo.matches("[A-Za-z0-9_]{3,16}")) {
+            JOptionPane.showMessageDialog(card,
+                    "Pseudo invalide. Utilise 3 à 16 caractères : lettres, chiffres ou _.",
+                    "Pseudo invalide", JOptionPane.WARNING_MESSAGE);
+            return;
+        }
+        cancelled = true;
+        gen++;                 // stoppe un éventuel login Microsoft en cours
+        Account a = Account.makeOffline(pseudo);
+        f.accounts.put(a);
+        f.accountChanged();
+        close();
     }
 
     private class Body extends JComponent {

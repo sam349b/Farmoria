@@ -5,7 +5,7 @@ import java.io.File;
 /** Réglages fixes du launcher Farmoria. */
 public final class Config {
 
-    public static final String LAUNCHER_VERSION = "1.4.1";
+    public static final String LAUNCHER_VERSION = "1.4.4";
     public static final String MC_VERSION = "1.8.9";
     public static final String FORGE_VERSION = "1.8.9-11.15.1.2318-1.8.9";
     public static final String FORGE_ID = "1.8.9-forge" + FORGE_VERSION;

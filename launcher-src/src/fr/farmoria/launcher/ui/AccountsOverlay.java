@@ -22,11 +22,11 @@ class AccountsOverlay extends Overlay {
     private final Map<String, BufferedImage> heads = new HashMap<String, BufferedImage>();
 
     AccountsOverlay(final LauncherFrame frame) {
-        super("Comptes", 440, 150 + Math.min(4, frame.accounts.accounts.size()) * 64);
+        super("Comptes", 440, 150 + Math.min(8, frame.accounts.accounts.size()) * 64);
         this.f = frame;
         final List<Account> list = frame.accounts.accounts;
         int y = 66;
-        for (int i = 0; i < Math.min(4, list.size()); i++) {
+        for (int i = 0; i < Math.min(8, list.size()); i++) {
             final Account a = list.get(i);
             Row r = new Row(a, i == 0);
             r.setBounds(24, y, cw - 48, 56);

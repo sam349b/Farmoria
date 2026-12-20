@@ -20,9 +20,26 @@ public class Account {
     public long mcExpires;
     public String msRefresh;
     public String skinUrl;
+    public boolean offline;   // compte hors-ligne (pseudo seul, sans compte Microsoft)
 
     public boolean expired() {
+        if (offline) return false;          // un compte offline ne se périme jamais
         return mcToken == null || System.currentTimeMillis() > mcExpires - 5 * 60 * 1000L;
+    }
+
+    /** Crée un compte hors-ligne à partir d'un simple pseudo (UUID hors-ligne déterministe, comme un serveur offline-mode). */
+    public static Account makeOffline(String pseudo) {
+        Account a = new Account();
+        a.name = pseudo;
+        a.offline = true;
+        a.mcToken = "0";                    // jeton factice : accepté par un serveur offline-mode
+        a.mcExpires = Long.MAX_VALUE;
+        a.msRefresh = null;
+        a.skinUrl = null;
+        java.util.UUID u = java.util.UUID.nameUUIDFromBytes(
+                ("OfflinePlayer:" + pseudo).getBytes(java.nio.charset.Charset.forName("UTF-8")));
+        a.uuid = u.toString();
+        return a;
     }
 
     /** Liste des comptes enregistrés (launcher/comptes.json), le premier est le compte actif. */
