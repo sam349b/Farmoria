@@ -1,7 +1,7 @@
 {
   "clientId": "99c47903-3768-4550-b2d5-9fbc7122c308",
   "launcherVersion": "1.4.5",
-  "message": null,
+  "message": "🚧 MAINTENANCE — Grosse mise a jour du serveur (nouveau spawn, nouvelle map, nouveautes). Le serveur rouvre tres bientot, merci de ta patience !",
   "news": [
     {
       "title": "Jouer sans compte",
@@ -46,13 +46,13 @@
       "text": "Une pioche qui monte du niveau 1 au niveau 50 en minant. Dès le niveau 30, elle casse les blocs en un seul coup."
     }
   ],
-  "modVersion": "2.1.47",
+  "modVersion": "2.1.48",
   "mods": [
     {
       "file": "Farmoria.jar",
       "url": "https://raw.githubusercontent.com/sam349b/farmoria/main/Farmoria.jar",
-      "sha1": "32a642a54a337b6f6b2ce84804778295642cc897",
-      "size": 1329704
+      "sha1": "65afb57b1342f041cab484a86b097bb8cb94b1fa",
+      "size": 1331617
     },
     {
       "file": "jei_1.8.9-2.28.18.186.jar",
@@ -62,5 +62,6 @@
     }
   ],
   "launcherSha1": "d8e65e2e2b131aa68b5919abd4351d46011cb4b3",
-  "server": "farmoria.mine.fun"
+  "server": "farmoria.mine.fun",
+  "maintenance": true
 }
