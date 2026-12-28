@@ -4,6 +4,12 @@
   "message": "",
   "news": [
     {
+      "title": "La grande mise à jour 2.1.80",
+      "date": "28/12/2026",
+      "tag": "MAJ",
+      "text": "Nouvelles interfaces, familiers en 3D avec compétences, factions refaites, pass de saison, totem de fertilité, semoirs, XP x2 surprise chaque semaine et bien plus. Tout est dans l'onglet Nouveautés de ton inventaire."
+    },
+    {
       "title": "Jouer sans compte",
       "date": "20/12/2026",
       "tag": "Launcher",
@@ -46,13 +52,13 @@
       "text": "Une pioche qui monte du niveau 1 au niveau 50 en minant. Dès le niveau 30, elle casse les blocs en un seul coup."
     }
   ],
-  "modVersion": "2.1.75",
+  "modVersion": "2.1.80",
   "mods": [
     {
       "file": "Farmoria.jar",
       "url": "https://raw.githubusercontent.com/sam349b/farmoria/main/Farmoria.jar",
-      "sha1": "b9b47261543abae9f11d55e0718384c6684cd211",
-      "size": 1496003
+      "sha1": "c8dd82340dd222d7b2e79e9cdfc4d55554a33cca",
+      "size": 2096145
     },
     {
       "file": "jei_1.8.9-2.28.18.186.jar",
