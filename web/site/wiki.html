@@ -82,11 +82,14 @@ td:first-child{min-width:110px}td:nth-child(6){min-width:200px}
 .recs{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,270px),1fr));gap:24px;margin-top:30px}
 .rec{padding:16px;image-rendering:auto}
 .rname{font-size:25px;line-height:1.05}.rnote{font-size:15px;line-height:1.35;margin-top:4px}
-.cg{display:grid;grid-template-columns:repeat(3,44px);grid-auto-rows:44px;width:fit-content;margin:12px 0;padding:6px;background:#c6c6c6;box-shadow:inset 3px 3px 0 #fff,inset -3px -3px 0 #555}
-.cg div{display:grid;place-items:center;background:#8b8b8b;box-shadow:inset 3px 3px 0 #373737,inset -3px -3px 0 #fff}
-.cg i{width:30px;height:30px;display:grid;place-items:center}
-.cg i,.leg i{font:400 24px/1 "Jersey 15",sans-serif;box-shadow:inset 3px 3px 0 #ffffff66,inset -3px -3px 0 #00000055}
-.leg{font-size:15px;display:flex;flex-wrap:wrap;gap:6px 14px}.leg span{display:inline-flex;align-items:center;gap:6px}.leg i{width:24px;height:24px;display:grid;place-items:center;flex:none;font-size:19px}
+.o{display:block;width:32px;height:32px;background:url(/img/crafts.png) 0 0/1600% auto no-repeat;image-rendering:pixelated}
+.choix{display:flex;gap:4px;margin-top:8px}.choix button{width:44px;height:44px;padding:6px;border:0;background:#f6dfb4;box-shadow:inset 0 0 0 2px #b98a4c;cursor:pointer}.choix button[aria-pressed=true]{background:var(--or);box-shadow:inset 0 0 0 3px var(--bord)}
+.etabli{display:flex;align-items:center;justify-content:space-between;gap:8px;width:fit-content;margin:12px 0 8px;padding:8px;background:#c6c6c6;box-shadow:inset 3px 3px 0 #fff,inset -3px -3px 0 #555}
+.cg{display:grid;grid-template-columns:repeat(3,38px);grid-auto-rows:38px}
+.cg div,.res{display:grid;place-items:center;background:#8b8b8b;box-shadow:inset 2px 2px 0 #373737,inset -2px -2px 0 #fff}
+.res{position:relative;width:60px;height:60px}.res .o{width:48px;height:48px;image-rendering:auto}.res em{position:absolute;right:5px;bottom:1px;font:400 24px/1 "Jersey 15",sans-serif;color:#fff;text-shadow:2px 2px 0 #3f3f3f}
+.fl{width:24px;height:20px;background:#8b8b8b;clip-path:polygon(0 35%,50% 35%,50% 0,100% 50%,50% 100%,50% 65%,0 65%)}
+.leg{list-style:none;padding:0;font-size:15px;display:grid;gap:2px}.leg li{display:flex;align-items:center;gap:8px}.leg .o{width:24px;height:24px;flex:none;image-rendering:auto}
 footer{background:#1b1b1f;color:#d9d6cf;text-align:center;padding:44px 16px;border-top:16px solid #2d2d33}footer img{width:220px}footer p{margin-top:8px}footer a{color:var(--or)}
 @media(max-width:1000px){html{scroll-padding-top:150px}.haut a:first-child{margin-left:0}
 aside{position:sticky;top:0;left:0;width:auto;padding:0;height:0;z-index:8}
@@ -286,10 +289,11 @@ aside{top:66px;height:auto}.panneau{position:relative;top:0;margin:0;padding:8px
 
 <section id="outils">
 <h2><img class="ic" src="/img/i_pioche.png" width="48" height="48" alt="">Outils et armures</h2>
-<p>Chaque minerai donne une panoplie d'outils (le lingot <code>I</code> = azurite, rubellite, obscurium ou solarite). Les recettes sont celles de Minecraft. La solarite n'a pas de houe.</p>
+<p>Chaque minerai donne une panoplie d'outils : choisis le minerai avec les petits boutons. Les recettes sont celles de Minecraft. La solarite n'a pas de houe.</p>
 <div class="recs" data-cat="outils"></div>
 <h3 class="sh">Armures de minerai</h3>
 <p>Casque, plastron, jambières et bottes se craftent comme dans Minecraft, avec les lingots des 4 minerais.</p>
+<div class="recs" data-cat="armures"></div>
 <h3 class="sh">Armure de voyage</h3>
 <p class="note">Une armure légère : chaque pièce portée te fait courir 10 % plus vite.</p>
 <div class="recs" data-cat="armure"></div>
@@ -516,7 +520,7 @@ aside{top:66px;height:auto}.panneau{position:relative;top:0;margin:0;padding:8px
 <p>Le <b>Grinder</b> est une station pour traiter les minerais haut de gamme. On l'améliore avec des <b>modules</b> (les F1→F2→F3 se craftent en chaîne). Il a sa propre interface de forge : verse de la <b>lave</b> au centre pour le chauffer.</p>
 <img class="shot" src="/img/grinder.jpg" width="1100" height="421" loading="lazy" alt="L'interface du Grinder, froide puis chaude">
 
-<div class="grid"><div class="bois"><h3>Fabriquer un marteau</h3><p>Fais fondre des lingots, puis coule-les dans un <b>patron</b> du même minerai. Les marteaux en obscurium et solarite ne se font qu'ici.</p></div><div class="bois"><h3>L'améliorer</h3><p>Mets le marteau et un module dans le Grinder. Seuls ceux en obscurium et solarite s'améliorent. Le module Vitesse va sur l'obscurium.</p></div></div>
+<div class="grid"><div class="bois"><h3>Fabriquer un marteau</h3><p>Fais fondre des lingots, puis coule-les dans un <b>moule</b> du même minerai. Les marteaux en obscurium et solarite ne se font qu'ici.</p></div><div class="bois"><h3>L'améliorer</h3><p>Mets le marteau et un module dans le Grinder. Seuls ceux en obscurium et solarite s'améliorent. Le module Vitesse va sur l'obscurium.</p></div></div>
 <div class="recs" data-cat="modules"></div>
 </section>
 
@@ -615,69 +619,14 @@ aside{top:66px;height:auto}.panneau{position:relative;top:0;margin:0;padding:8px
 </div>
 <footer><img src="/img/logo.png" width="585" height="116" alt="Farmoria"><p>farmoria.mine.fun</p><p><a href="/">Retour au site</a></p><p>Une question ? Contacte <b>Sam349b_</b></p></footer>
 <script>
-const RECIPES=[
-{cat:"minerais",name:"Bloc de minerai",note:"9 lingots → 1 bloc. (1 bloc → 9 lingots en inverse.) Vaut pour les 4 minerais.",rows:["III","III","III"],leg:{I:"Lingot (azurite / rubellite / obscurium / solarite)"}},
-{cat:"outils",name:"Épée",rows:["I","I","S"],leg:{I:"Lingot du minerai",S:"Bâton"}},
-{cat:"outils",name:"Pioche",rows:["III"," S "," S "],leg:{I:"Lingot du minerai",S:"Bâton"}},
-{cat:"outils",name:"Hache",rows:["II","IS"," S"],leg:{I:"Lingot du minerai",S:"Bâton"}},
-{cat:"outils",name:"Pelle",rows:["I","S","S"],leg:{I:"Lingot du minerai",S:"Bâton"}},
-{cat:"outils",name:"Houe",note:"Azurite, rubellite ou obscurium.",rows:["II"," S"," S"],leg:{I:"Lingot du minerai",S:"Bâton"}},
-{cat:"outils",name:"Marteau",note:"Casse en 3x3. Azurite et rubellite seulement, les autres se font au Grinder.",rows:["III","ISI"," S "],leg:{I:"Lingot du minerai",S:"Bâton"}},
-{cat:"armure",name:"Casque de voyage",rows:["TTT","L L",""],leg:{T:"Lingot azurite",L:"Cuir"}},
-{cat:"armure",name:"Plastron de voyage",rows:["T T","TFT","TFT"],leg:{T:"Lingot azurite",F:"Plume"}},
-{cat:"armure",name:"Jambières de voyage",rows:["TTT","T T","L L"],leg:{T:"Lingot azurite",L:"Cuir"}},
-{cat:"armure",name:"Bottes de voyage",rows:["T T","L L",""],leg:{T:"Lingot azurite",L:"Cuir"}},
-{cat:"pommes",name:"Pomme (niv. 1)",note:"Idem pour azurite / rubellite / obscurium.",rows:["III","IAI","III"],leg:{I:"Lingot du minerai",A:"Pomme"}},
-{cat:"pommes",name:"Pomme (niv. 2)",note:"Effet doublé. Idem pour les 3 minerais.",rows:["BBB","BAB","BBB"],leg:{B:"Bloc du minerai",A:"Pomme"}},
-{cat:"pommes",name:"Pomme Ultime",rows:["ABR","OGO","PBS"],leg:{A:"Bloc azurite",R:"Bloc rubellite",P:"Bloc obscurium",S:"Bloc solarite",B:"Obsidienne",O:"Obsidienne",G:"Pomme dorée enchantée"}},
-{cat:"sacs",name:"Sac Azurite (9)",rows:["CCC","CIC","CCC"],leg:{C:"Cuir",I:"Lingot azurite"}},
-{cat:"sacs",name:"Sac Rubellite (18)",rows:["RRR","RBR","RRR"],leg:{R:"Lingot rubellite",B:"Sac azurite"}},
-{cat:"sacs",name:"Sac Obscurium (27)",rows:["OOO","OBO","OOO"],leg:{O:"Lingot obscurium",B:"Sac rubellite"}},
-{cat:"sacs",name:"Sac Solarite (36)",rows:["SSS","SBS","SSS"],leg:{S:"Lingot solarite",B:"Sac obscurium"}},
-{cat:"portail",name:"Obsidienne de portail (×2)",rows:["OOO","OPO","OOO"],leg:{O:"Obsidienne",P:"Lingot obscurium"}},
-{cat:"portail",name:"Pupitre d'allumage",rows:["OOO"," S "," O "],leg:{O:"Obsidienne",S:"Bloc solarite"}},
-{cat:"objets",name:"Poubelle",rows:["III","IHI","III"],leg:{I:"Fer",H:"Entonnoir"}},
-{cat:"familier",name:"Œuf de familier",rows:["WRW","RER","WBW"],leg:{W:"Laine",R:"Lingot rubellite",E:"Œuf",B:"Os"}},
-{cat:"objets",name:"Aimant",rows:["IRI","ROR","IRI"],leg:{I:"Fer",R:"Redstone",O:"Lingot obscurium"}},
-{cat:"objets",name:"Pioche ascendante",note:"Fusionne les 3 pioches de minerai.",rows:["ABC"," O "," O "],leg:{A:"Pioche azurite",B:"Pioche rubellite",C:"Pioche obscurium",O:"Obsidienne"}},
-{cat:"objets",name:"Deltaplane",rows:["GGG","TST"," S "],leg:{G:"Verre",T:"Lingot azurite",S:"Bâton"}},
-{cat:"objets",name:"Élévateur",rows:["WWW","WEW","WWW"],leg:{W:"Laine",E:"Perle de l'Ender"}},
-{cat:"objets",name:"Boussole de hunter",rows:[" T ","TCT"," T "],leg:{T:"Lingot azurite",C:"Boussole"}},
-{cat:"objets",name:"Détecteur de spawner",rows:["ITI","TCT","ITI"],leg:{I:"Fer",T:"Lingot azurite",C:"Boussole"}},
-{cat:"objets",name:"Marteau de spawner",rows:["TOT","OSO"," S "],leg:{T:"Lingot azurite",O:"Obsidienne",S:"Bâton"}},
-{cat:"objets",name:"Spawner de ferme",rows:["BTB","TET","BTB"],leg:{B:"Barreaux de fer",T:"Lingot azurite",E:"Perle de l'Ender"}},
-{cat:"objets",name:"Vendeur portable",rows:["E","G","H"],leg:{E:"Émeraude",G:"Lingot d'or",H:"Entonnoir"}},
-{cat:"objets",name:"Capuche de l'Ombre",rows:["WOW","WPW",""],leg:{W:"Laine noire",O:"Lingot obscurium",P:"Perle de l'Ender"}},
-{cat:"minerais",name:"Lingot de réparation",note:"1 lingot redonne 9 pépites.",rows:["NNN","NNN","NNN"],leg:{N:"Pépite de réparation"}},
-{cat:"farm",name:"Totem de fertilité",note:"Farmer 50.",rows:["RHR","LEL","RHR"],leg:{R:"Lingot rubellite",H:"Botte de foin",L:"Bûche",E:"Émeraude"}},
-{cat:"farm",name:"Semoir",note:"Un par minerai : azurite, rubellite ou obscurium.",rows:["IWI"," S "," S "],leg:{I:"Lingot du minerai",W:"Graines de blé",S:"Bâton"}},
-{cat:"farm",name:"Cisaille à graines",note:"Farmer 20.",rows:["BSB","",""],leg:{B:"Bloc azurite",S:"Cisaille"}},
-{cat:"farm",name:"Engrais à graines",note:"Recette sans forme : 1 lingot d'azurite + 4 poudres d'os.",rows:["OO","OO","I"],leg:{O:"Poudre d'os",I:"Lingot azurite"}},
-{cat:"objets",name:"Talisman farmer",rows:["PWP","WDW","PWP"],leg:{P:"Lingot obscurium",W:"Blé",D:"Diamant"}},
-{cat:"objets",name:"Talisman hunter",rows:["PBP","BDB","PBP"],leg:{P:"Lingot obscurium",B:"Os",D:"Diamant"}},
-{cat:"objets",name:"Bloc de grotte (×2)",rows:["TAT","PEP","TAT"],leg:{T:"Lingot azurite",A:"Lingot rubellite",P:"Lingot obscurium",E:"Lingot solarite"}},
-{cat:"objets",name:"Baguette de construction",note:"Un niveau par minerai (I = lingot du minerai).",rows:[" II"," SI","S  "],leg:{I:"Lingot du minerai",S:"Bâton"}},
-{cat:"objets",name:"Guide (livre)",note:"Recette sans forme : livre + lingot d'azurite.",rows:["","LB",""],leg:{L:"Livre",B:"Lingot azurite"}},
-{cat:"modules",name:"Grinder",rows:["TNT","AFA","BPB"],leg:{T:"Lingot azurite",N:"Enclume",A:"Lingot rubellite",F:"Four",B:"Bloc de fer",P:"Lingot obscurium"}},
-{cat:"modules",name:"Patron de marteau",note:"Un par minerai.",rows:[" T ","TPT"," T "],leg:{T:"Lingot du minerai",P:"Papier"}},
-{cat:"modules",name:"Forge casing (×4)",rows:["ISI","STS","ISI"],leg:{I:"Fer",S:"Pierre taillée",T:"Lingot azurite"}},
-{cat:"modules",name:"Module F1",rows:[" D ","DTD"," D "],leg:{D:"Diamant",T:"Lingot azurite"}},
-{cat:"modules",name:"Module F2",rows:[" A ","AMA"," A "],leg:{A:"Lingot rubellite",M:"Module F1"}},
-{cat:"modules",name:"Module F3",rows:[" P ","PMP"," P "],leg:{P:"Lingot obscurium",M:"Module F2"}},
-{cat:"modules",name:"Module fonte",rows:[" B ","BFB"," B "],leg:{B:"Bâton de blaze",F:"Four"}},
-{cat:"modules",name:"Module vitesse",rows:[" S ","ROR"," S "],leg:{S:"Sucre",R:"Bloc de redstone",O:"Lingot obscurium"}},
-{cat:"rangement",name:"Tiroir simple",rows:["PPP"," C ","PPP"],leg:{P:"Planche",C:"Coffre"}},
-{cat:"rangement",name:"Tiroir quadruple (×2)",rows:["CPC","PPP","CPC"],leg:{C:"Coffre",P:"Planche"}},
-{cat:"rangement",name:"Amélioration de tiroir",note:"Un niveau par minerai.",rows:["SIS","IPI","SIS"],leg:{S:"Bâton",I:"Lingot du minerai",P:"Planche"}},
-{cat:"rangement",name:"Tiroir void (vide)",rows:["SOS","OEO","SOS"],leg:{S:"Bâton",O:"Obsidienne",E:"Perle de l'Ender"}},
-{cat:"rangement",name:"Clé de tiroir",rows:[" G","G ",""],leg:{G:"Lingot d'or"}},
-];
-const COL=[[/azurite/,'#2f74c0'],[/rubellite/,'#c43f7a'],[/obscurium/,'#6f5a9b'],[/solarite/,'#e0a52e'],[/réparation/,'#3fbf9a'],[/obsidienne|laine noire/,'#241a33'],[/diamant/,'#4fc6d8'],[/émeraude/,'#2fae57'],[/redstone/,'#c0392b'],[/\bor\b|dorée|blé|foin|blaze/,'#e6c23a'],[/\bfer\b|cisaille|enclume|entonnoir/,'#aab2b8'],[/bâton|planche|bûche|coffre|bois/,'#8a6a3a'],[/cuir|livre/,'#9c6b3f'],[/pomme/,'#c8342b'],[/laine|plume|œuf|\bos\b|poudre|sucre|papier|verre/,'#ece6d6'],[/ender/,'#1f7a68']];
-const col=n=>(COL.find(c=>c[0].test(n.toLowerCase()))||[0,'#77716a'])[1];
-const pion=(k,n)=>{const c=col(n),v=parseInt(c.slice(1),16),l=(v>>16)*.3+(v>>8&255)*.59+(v&255)*.11;return `<i style="background:${c};color:${l>140?'#33200f':'#fff'}">${k}</i>`};
-const carte=r=>{let g='',u=new Set;for(let y=0;y<3;y++)for(const k of (r.rows[y]||'').padEnd(3)){if(k!=' ')u.add(k);g+=k==' '?'<div></div>':`<div>${pion(k,r.leg[k])}</div>`}
-return `<div class="rec"><div class="rname">${r.name}</div>${r.note?`<div class="rnote">${r.note}</div>`:''}<div class="cg" aria-hidden="true">${g}</div><div class="leg">${[...u].map(k=>`<span>${pion(k,r.leg[k])}${r.leg[k]}</span>`).join('')}</div></div>`};
-document.querySelectorAll('.recs').forEach(c=>c.innerHTML=RECIPES.filter(r=>r.cat==c.dataset.cat).map(carte).join(''));
+const NOMS=["Pomme d'azurite","Pomme d'azurite suprême","Pomme d'obscurium","Pomme d'obscurium suprême","Pomme de rubellite","Pomme de rubellite suprême","Pomme ultime","Bottes en azurite","Plastron en azurite","Casque en azurite","Jambières en azurite","Bottes en obscurium","Plastron en obscurium","Casque en obscurium","Jambières en obscurium","Bottes en rubellite","Plastron en rubellite","Casque en rubellite","Jambières en rubellite","Bottes en solarite","Plastron en solarite","Casque en solarite","Jambières en solarite","Pioche ascendante","Hache en azurite","Hache en obscurium","Hache en rubellite","Hache en solarite","Sac à dos en azurite","Sac à dos en obscurium","Sac à dos en rubellite","Sac à dos en solarite","Bloc d'azurite","Bloc d'obscurium","Bloc de rubellite","Bloc de solarite","Baguette de construction en azurite","Baguette de construction en obscurium","Baguette de construction en rubellite","Baguette de construction en solarite","Bloc de grotte","Tiroir","Tiroir à 4 compartiments","Clé de tiroir","Amélioration de tiroir en azurite (x2)","Amélioration de tiroir en obscurium (x8)","Amélioration de tiroir en rubellite (x4)","Amélioration de tiroir en solarite (x16)","Amélioration de tiroir : Vide","Ascenseur","Œuf de familier","Spawner Farmoria","Totem de fertilité","Bloc de forge","Grinder","Guide de Farmoria","Marteau en azurite","Marteau en obscurium","Marteau en rubellite","Marteau en solarite","Deltaplane","Houe en azurite","Houe en obscurium","Houe en rubellite","Boussole du chasseur","Lingot d'azurite","Lingot d'obscurium","Lingot de réparation","Lingot de rubellite","Lingot de solarite","Aimant","Module Fortune I","Module Fortune II","Module Fortune III","Module Fusion","Module Vitesse","Pépite de réparation","Moule de marteau d'azurite","Moule de marteau d'obscurium","Moule de marteau de rubellite","Moule de marteau de solarite","Pioche en azurite","Pioche en obscurium","Pioche en rubellite","Pioche en solarite","Obsidienne de portail","Pupitre du portail","Poubelle","Engrais à graines","Cisaille à graines","Semoir en azurite","Semoir en obscurium","Semoir en rubellite","Vendeur portable","Capuche de l'Ombre","Pelle en azurite","Pelle en obscurium","Pelle en rubellite","Pelle en solarite","Détecteur de spawners","Marteau à spawners","Épée en azurite","Épée en obscurium","Épée en rubellite","Épée en solarite","Talisman de graines","Talisman de chasseur","Bottes Travel","Plastron Travel","Casque Travel","Jambières Travel","Enclume","Pomme","Bâton de Blaze","Os","Livre","Coffre","Boussole","Diamant","Poudre d'os","Œuf","Émeraude","Perle du Néant","Plume","Fourneau","Verre","Lingot d'or","Pomme dorée enchantée","Bloc de paille","Entonnoir","Barreaux de fer","Bloc de fer","Lingot de fer","Cuir","Bûche","Obsidienne","Papier","Planches","Redstone","Bloc de redstone","Cisailles","Bâton","Pierre taillée","Sucre","Blé","Graines de blé","Laine (toutes les couleurs)","Laine noire"],
+CRAFTS=[["minerais",[[32,1,0,[65,65,65,65,65,65,65,65,65]],[34,1,0,[68,68,68,68,68,68,68,68,68]],[33,1,0,[66,66,66,66,66,66,66,66,66]],[35,1,0,[69,69,69,69,69,69,69,69,69]]],"1 bloc redonne 9 lingots.",""],["minerais",[[67,1,0,[76,76,76,76,76,76,76,76,76]]],"1 lingot redonne 9 pépites.",""],["outils",[[101,1,0,[65,-1,-1,65,-1,-1,141,-1,-1]],[103,1,0,[68,-1,-1,68,-1,-1,141,-1,-1]],[102,1,0,[66,-1,-1,66,-1,-1,141,-1,-1]],[104,1,0,[69,-1,-1,69,-1,-1,141,-1,-1]]],"",""],["outils",[[81,1,0,[65,65,65,-1,141,-1,-1,141,-1]],[83,1,0,[68,68,68,-1,141,-1,-1,141,-1]],[82,1,0,[66,66,66,-1,141,-1,-1,141,-1]],[84,1,0,[69,69,69,-1,141,-1,-1,141,-1]]],"",""],["outils",[[24,1,0,[65,65,-1,65,141,-1,-1,141,-1]],[26,1,0,[68,68,-1,68,141,-1,-1,141,-1]],[25,1,0,[66,66,-1,66,141,-1,-1,141,-1]],[27,1,0,[69,69,-1,69,141,-1,-1,141,-1]]],"",""],["outils",[[95,1,0,[65,-1,-1,141,-1,-1,141,-1,-1]],[97,1,0,[68,-1,-1,141,-1,-1,141,-1,-1]],[96,1,0,[66,-1,-1,141,-1,-1,141,-1,-1]],[98,1,0,[69,-1,-1,141,-1,-1,141,-1,-1]]],"",""],["outils",[[61,1,0,[65,65,-1,-1,141,-1,-1,141,-1]],[63,1,0,[68,68,-1,-1,141,-1,-1,141,-1]],[62,1,0,[66,66,-1,-1,141,-1,-1,141,-1]]],"",""],["outils",[[56,1,0,[65,65,65,65,141,65,-1,141,-1]],[58,1,0,[68,68,68,68,141,68,-1,141,-1]]],"Casse en 3x3. Ceux en obscurium et solarite se font au Grinder.",""],["armures",[[9,1,0,[65,65,65,65,-1,65,-1,-1,-1]],[17,1,0,[68,68,68,68,-1,68,-1,-1,-1]],[13,1,0,[66,66,66,66,-1,66,-1,-1,-1]],[21,1,0,[69,69,69,69,-1,69,-1,-1,-1]]],"",""],["armures",[[8,1,0,[65,-1,65,65,65,65,65,65,65]],[16,1,0,[68,-1,68,68,68,68,68,68,68]],[12,1,0,[66,-1,66,66,66,66,66,66,66]],[20,1,0,[69,-1,69,69,69,69,69,69,69]]],"",""],["armures",[[10,1,0,[65,65,65,65,-1,65,65,-1,65]],[18,1,0,[68,68,68,68,-1,68,68,-1,68]],[14,1,0,[66,66,66,66,-1,66,66,-1,66]],[22,1,0,[69,69,69,69,-1,69,69,-1,69]]],"",""],["armures",[[7,1,0,[65,-1,65,65,-1,65,-1,-1,-1]],[15,1,0,[68,-1,68,68,-1,68,-1,-1,-1]],[11,1,0,[66,-1,66,66,-1,66,-1,-1,-1]],[19,1,0,[69,-1,69,69,-1,69,-1,-1,-1]]],"",""],["armure",[[109,1,0,[65,65,65,133,-1,133,-1,-1,-1]]],"",""],["armure",[[108,1,0,[65,-1,65,65,123,65,65,123,65]]],"",""],["armure",[[110,1,0,[65,65,65,65,-1,65,133,-1,133]]],"",""],["armure",[[107,1,0,[65,-1,65,133,-1,133,-1,-1,-1]]],"",""],["pommes",[[0,1,0,[65,65,65,65,112,65,65,65,65]],[4,1,0,[68,68,68,68,112,68,68,68,68]],[2,1,0,[66,66,66,66,112,66,66,66,66]]],"Niveau 1.",""],["pommes",[[1,1,0,[32,32,32,32,112,32,32,32,32]],[5,1,0,[34,34,34,34,112,34,34,34,34]],[3,1,0,[33,33,33,33,112,33,33,33,33]]],"Niveau 2 : effet doublé.",""],["pommes",[[6,1,0,[32,135,34,135,127,135,33,135,35]]],"",""],["sacs",[[28,1,0,[133,133,133,133,65,133,133,133,133]]],"",""],["sacs",[[30,1,0,[68,68,68,68,28,68,68,68,68]]],"Le contenu est gardé.",""],["sacs",[[29,1,0,[66,66,66,66,30,66,66,66,66]]],"Le contenu est gardé.",""],["sacs",[[31,1,0,[69,69,69,69,29,69,69,69,69]]],"Le contenu est gardé.",""],["portail",[[85,2,0,[135,135,135,135,66,135,135,135,135]]],"",""],["portail",[[86,1,0,[135,135,135,-1,35,-1,-1,135,-1]]],"Il allume le portail.",""],["familier",[[50,1,0,[146,68,146,68,120,68,146,114,146]]],"",""],["farm",[[52,1,0,[68,128,68,134,121,134,68,128,68]]],"Farmer 50.",""],["farm",[[90,1,0,[65,145,65,-1,141,-1,-1,141,-1]],[92,1,0,[68,145,68,-1,141,-1,-1,141,-1]],[91,1,0,[66,145,66,-1,141,-1,-1,141,-1]]],"",""],["farm",[[89,1,0,[32,140,32,-1,-1,-1,-1,-1,-1]]],"Farmer 20.",""],["farm",[[88,1,1,[65,119,119,119,119,-1,-1,-1,-1]]],"",""],["objets",[[93,1,0,[121,-1,-1,126,-1,-1,129,-1,-1]]],"",""],["objets",[[94,1,0,[147,66,147,147,122,147,-1,-1,-1]]],"",""],["objets",[[87,1,0,[132,132,132,132,129,132,132,132,132]]],"",""],["objets",[[70,1,0,[132,138,132,138,66,138,132,138,132]]],"",""],["objets",[[23,1,0,[81,83,82,-1,135,-1,-1,135,-1]]],"Fusionne les 3 pioches de minerai.",""],["objets",[[60,1,0,[125,125,125,65,141,65,-1,141,-1]]],"",""],["objets",[[49,1,0,[146,146,146,146,122,146,146,146,146]]],"L'élévateur du serveur.",""],["objets",[[64,1,0,[-1,65,-1,65,117,65,-1,65,-1]]],"",""],["objets",[[99,1,0,[132,65,132,65,117,65,132,65,132]]],"",""],["objets",[[100,1,0,[65,135,65,135,141,135,-1,141,-1]]],"",""],["objets",[[51,1,0,[130,65,130,65,122,65,130,65,130]]],"",""],["objets",[[105,1,0,[66,144,66,144,118,144,66,144,66]]],"",""],["objets",[[106,1,0,[66,114,66,114,118,114,66,114,66]]],"",""],["objets",[[40,2,0,[65,68,65,66,69,66,65,68,65]]],"",""],["objets",[[55,1,1,[115,65,-1,-1,-1,-1,-1,-1,-1]]],"",""],["objets",[[36,1,0,[-1,65,65,-1,141,65,141,-1,-1]],[38,1,0,[-1,68,68,-1,141,68,141,-1,-1]],[37,1,0,[-1,66,66,-1,141,66,141,-1,-1]],[39,1,0,[-1,69,69,-1,141,69,141,-1,-1]]],"Pose jusqu'à 9, 25, 49 ou 81 blocs.",""],["modules",[[54,1,0,[65,111,65,68,124,68,131,66,131]]],"",""],["modules",[[53,4,0,[132,142,132,142,65,142,132,142,132]]],"",""],["modules",[[77,1,0,[-1,65,-1,65,136,65,-1,65,-1]],[79,1,0,[-1,68,-1,68,136,68,-1,68,-1]],[78,1,0,[-1,66,-1,66,136,66,-1,66,-1]],[80,1,0,[-1,69,-1,69,136,69,-1,69,-1]]],"À mettre dans le Grinder.",""],["modules",[[57,1,1,[57,113,-1,-1,-1,-1,-1,-1,-1]],[59,1,1,[59,113,-1,-1,-1,-1,-1,-1,-1]]],"Le minerai cassé est fondu tout seul.","Marteau avec Fusion"],["modules",[[71,1,0,[-1,118,-1,118,65,118,-1,118,-1]]],"",""],["modules",[[72,1,0,[-1,68,-1,68,71,68,-1,68,-1]]],"",""],["modules",[[73,1,0,[-1,66,-1,66,72,66,-1,66,-1]]],"",""],["modules",[[74,1,0,[-1,113,-1,113,124,113,-1,113,-1]]],"",""],["modules",[[75,1,0,[-1,143,-1,139,66,139,-1,143,-1]]],"",""],["rangement",[[41,1,0,[137,137,137,-1,116,-1,137,137,137]]],"",""],["rangement",[[42,2,0,[116,137,116,137,137,137,116,137,116]]],"",""],["rangement",[[44,1,0,[141,65,141,65,137,65,141,65,141]],[46,1,0,[141,68,141,68,137,68,141,68,141]],[45,1,0,[141,66,141,66,137,66,141,66,141]],[47,1,0,[141,69,141,69,137,69,141,69,141]]],"",""],["rangement",[[48,1,0,[141,135,141,135,122,135,141,135,141]]],"",""],["rangement",[[43,1,0,[-1,126,-1,126,-1,-1,-1,-1,-1]]],"",""]],
+LIG=10;
+const ico=(i,q)=>`<i class="o" style="background-position:${i%16*100/15}% ${(i>>4)*100/(LIG-1)}%"${q?` title="${NOMS[i].replace(/"/g,'')}"`:''}></i>`;
+const carte=(r,k)=>{const [o,n,libre,g]=r[1][k],u=new Map;g.forEach(i=>i<0||u.set(i,(u.get(i)||0)+1));
+return `<div class="rname">${r[3]||NOMS[o]}</div>${r[2]?`<div class="rnote">${r[2]}</div>`:''}${r[1].length>1?`<div class="choix">${r[1].map((v,i)=>`<button type="button" data-k="${i}" aria-pressed="${i==k}" aria-label="${NOMS[v[0]]}" title="${NOMS[v[0]]}">${ico(v[0])}</button>`).join('')}</div>`:''}<div class="etabli" aria-hidden="true"><div class="cg">${g.map(i=>`<div>${i<0?'':ico(i,1)}</div>`).join('')}</div><b class="fl"></b><div class="res">${ico(o,1)}${n>1?`<em>${n}</em>`:''}</div></div>${libre?'<div class="rnote">Dans n\'importe quel ordre.</div>':''}<ul class="leg">${[...u].map(([i,c])=>`<li>${ico(i)}${c} × ${NOMS[i]}</li>`).join('')}</ul>`};
+document.querySelectorAll('.recs').forEach(z=>CRAFTS.filter(r=>r[0]==z.dataset.cat).forEach(r=>{const d=document.createElement('div');d.className='rec';d.innerHTML=carte(r,0);
+d.onclick=e=>{const b=e.target.closest('button');if(!b)return;d.innerHTML=carte(r,+b.dataset.k);d.querySelector(`[data-k="${b.dataset.k}"]`).focus({preventScroll:true})};z.append(d)}));
 const $=i=>document.getElementById(i),q=$('q'),nav=$('nav'),pan=document.querySelector('.panneau'),bands=[...document.querySelectorAll('.band[data-n]')],secs=[...document.querySelectorAll('section[id]')],links=[...nav.children];
 const net=t=>t.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'');
 const txt=new Map(secs.map(s=>[s,net(s.textContent)]));
