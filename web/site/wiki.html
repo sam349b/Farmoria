@@ -1,0 +1,694 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Wiki Farmoria</title>
+<meta http-equiv="Cache-Control" content="no-cache">
+<meta name="description" content="Wiki complet du serveur Minecraft Farmoria : toutes les recettes de craft, les 3 métiers, les factions, le pass de saison, les familiers, les commandes et l'économie.">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://farmoria.strator.gg/wiki.html">
+<meta property="og:type" content="website"><meta property="og:site_name" content="Farmoria"><meta property="og:url" content="https://farmoria.strator.gg/wiki.html">
+<meta property="og:title" content="Wiki Farmoria — serveur Minecraft de farm moddé">
+<meta property="og:description" content="Wiki complet du serveur Minecraft Farmoria : toutes les recettes de craft, les 3 métiers, les factions, le pass de saison, les familiers, les commandes et l'économie.">
+<meta property="og:image" content="https://farmoria.strator.gg/img/apercu.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/img/icone.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Nunito:wght@500;800&family=Jersey+15&display=swap">
+<style>
+:root{color-scheme:light;--bois:#e6c48c;--bord:#5b3a1d;--encre:#33200f;--or:#ffc93c;--terre:#2b180d;--herbe:#a8d468;--foret:#1f3d22;--neige:#e9f4fc;--ble:#f4c95d;--m:max(16px,calc(50% - 640px))}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:84px}
+body{margin:0;background:var(--terre);color:var(--encre);font:17px/1.55 Nunito,"Trebuchet MS",Verdana,sans-serif;overflow-x:clip}
+h1,h2,h3,th,nav a,button,.tag,.rname{font-family:"Jersey 15","Trebuchet MS",sans-serif;font-weight:400}
+h1,h2,h3,p,ul,ol{margin:0}
+a{color:inherit}img{max-width:100%;height:auto}[hidden],.hid{display:none!important}
+:focus-visible{outline:4px solid #fff;outline-offset:2px;box-shadow:0 0 0 8px #33200f}
+.haut{position:sticky;top:0;z-index:9;background:#7a4f2a;border-bottom:4px solid var(--bord);box-shadow:inset 0 4px 0 #96653a}
+.haut div{display:flex;gap:4px;overflow-x:auto;max-width:1240px;margin:auto;padding:6px max(16px,2vw);scrollbar-width:none}
+.haut a{flex:none;padding:10px 14px;color:#fff3d6;text-decoration:none;font-size:23px}
+.haut a:hover,.haut a[aria-current]{background:#5b3a1d}.haut a:first-child{margin-left:auto}.haut a:last-child{margin-right:auto;background:var(--or);color:var(--encre)}
+.sky{position:relative;overflow:hidden;height:clamp(400px,36vw,600px);background:linear-gradient(#4fa9e8,#8ccdf3 45%,#d9f0f7 75%);text-align:center;padding:36px 16px 0}
+.sky>div:not(.sol){position:relative;z-index:2}
+.sky .logo{width:min(420px,76vw);display:block;margin:auto}
+.sky h1{font-size:clamp(48px,5vw,68px);line-height:1;margin-top:6px}
+.sky p{font-size:20px;font-weight:800;text-wrap:balance}
+.sol{position:absolute;left:50%;bottom:0;width:max(100%,1000px);transform:translateX(-50%);aspect-ratio:680/150;background:url(/img/paysage.png) center bottom/100% auto;image-rendering:pixelated}
+.sol i{position:absolute;left:24.3%;top:-14.7%;width:9%;aspect-ratio:1;background:url(/img/ailes.png) center/100% 100%;image-rendering:pixelated}
+.sol img{position:absolute;bottom:27%}
+.soleil{position:absolute;left:7%;top:56px;width:88px;height:88px;background:#fff3b0;box-shadow:0 0 0 12px #ffe58a88,0 0 0 28px #ffe58a44}
+.nu{position:absolute;max-width:none;image-rendering:pixelated}
+.wiki{position:relative}
+aside{position:absolute;z-index:3;top:0;bottom:0;left:var(--m);width:250px;padding:40px 0}
+.panneau{position:sticky;top:92px;max-height:calc(100vh - 116px);display:flex;flex-direction:column;padding:26px 12px 12px}
+.panneau,.bois,.rec{margin:4px;background:repeating-linear-gradient(#e8c890 0 48px,#e3c086 48px 96px);color:var(--encre);box-shadow:0 -4px 0 var(--bord),0 4px 0 var(--bord),-4px 0 0 var(--bord),4px 0 0 var(--bord),0 12px 0 #0003}
+.panneau::before,.bois::before{content:"";position:absolute;left:-4px;right:-4px;top:-8px;height:24px;background:url(/img/b_mousse.png) 0 0/192px 24px repeat-x;image-rendering:pixelated}
+#q{width:100%;min-height:44px;padding:8px 12px;border:4px solid var(--bord);border-radius:0;background:#fff7e2;color:var(--encre);font:800 16px Nunito,sans-serif}#q::placeholder{color:#6b4c2c}
+#chap{display:none;min-height:44px;padding:4px 14px;border:4px solid var(--bord);background:var(--or);color:var(--encre);font-size:23px;cursor:pointer}
+#nav{overflow-y:auto;margin-top:10px;scrollbar-width:thin;scrollbar-color:#8a5b31 transparent}
+#nav a{display:block;padding:4px 10px;font-size:21px;line-height:1.25;text-decoration:none}
+#nav a:hover{background:#f6dfb4}#nav a.on{background:#4f7f2c;color:#fff}
+.band{position:relative;padding:84px var(--m) 72px calc(var(--m) + 298px)}
+.band::before{content:"";position:absolute;left:0;right:0;top:-1px;height:48px;background:var(--b) 0 0/256px 48px repeat-x;image-rendering:pixelated}
+.band:first-child{padding-top:44px}.band:first-child::before{display:none}
+.terre{background:var(--terre);color:#fff0d4}.herbe{background:var(--herbe)}.foret{background:var(--foret);color:#f1f8e4}.neige{background:var(--neige);color:#17324a}.pre{background:#bfe08a}.ble{background:var(--ble)}
+.mine{background:#4b4b50 url(/img/mine.png) center top/768px 384px;image-rendering:pixelated;color:#fff}
+.mine section>h2,.mine section>h3,.mine section>p{background:#2a2a2e;box-shadow:0 0 0 8px #2a2a2e;width:fit-content}
+section+section{margin-top:72px}
+section>*{margin-top:18px}section>h2{margin-top:0}
+h2{font-size:clamp(42px,4.4vw,58px);line-height:.95;display:flex;align-items:center;gap:14px;text-wrap:balance}
+.ic{flex:none;image-rendering:pixelated}
+.sh{font-size:34px;line-height:1;margin-top:36px}
+section>.grid{margin-top:30px}
+section>p{max-width:72ch}.note{font-size:16px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,270px),1fr));gap:26px 24px}
+.bois{position:relative;padding:28px 20px 20px;image-rendering:auto}
+section>.bois{margin-top:28px}.bois+.grid,.grid+.tw{margin-top:32px}
+.bois h3{font-size:28px;line-height:1}.bois p{margin-top:8px}.bois ol{margin-top:8px;padding-left:22px}
+.bois .shot{margin:4px 4px 20px;width:calc(100% - 8px)}
+code{font:800 .92em/1.4 Consolas,"Courier New",monospace;background:#fff7e2;color:#4a2c10;padding:1px 6px;box-shadow:inset 0 -2px 0 #dcb985;overflow-wrap:anywhere}
+.tw{overflow-x:auto;margin:22px 4px 4px;background:#fff3d9;color:var(--encre);box-shadow:0 -4px 0 var(--bord),0 4px 0 var(--bord),-4px 0 0 var(--bord),4px 0 0 var(--bord),0 12px 0 #0003;image-rendering:auto}
+table{width:100%;border-collapse:collapse}
+th{background:#7a4f2a;color:#fff3d6;font-size:23px;line-height:1.1;text-align:left}
+th,td{padding:9px 14px;vertical-align:top}tr:nth-child(odd) td{background:#f6e2ba}
+td:first-child{min-width:110px}td:nth-child(6){min-width:200px}
+.tag{display:inline-block;padding:1px 9px;font-size:20px;line-height:1.25;color:#fff}
+.t-az{background:#1d6fb0}.t-ru{background:#b02a63}.t-ob{background:#5d3f94}.t-so{background:#9a5a00}
+.ver{display:inline-block;background:var(--or);color:var(--encre);padding:0 10px;font:400 24px/1.4 "Jersey 15",sans-serif}
+.shot{display:block;width:calc(100% - 16px);margin:26px 8px 32px;box-shadow:0 -4px 0 var(--bord),0 4px 0 var(--bord),-4px 0 0 var(--bord),4px 0 0 var(--bord),0 0 0 8px #8a5b31;image-rendering:auto}
+.fams{list-style:none;display:grid;grid-template-columns:repeat(6,minmax(0,1fr));align-items:end;text-align:center;margin:30px 0 64px;padding:0;border-bottom:12px solid #6fae3f;box-shadow:0 8px 0 #4f8f34,0 28px 0 #7a4f2a,0 36px 0 #5b3a1d}
+.fams img{display:block;margin:0 auto -6px;max-height:140px;width:auto;position:relative}.fams b{font:400 23px/1.1 "Jersey 15",sans-serif;display:block;padding-bottom:12px}.vole img{margin-bottom:26px}
+.recs{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,270px),1fr));gap:24px;margin-top:30px}
+.rec{padding:16px;image-rendering:auto}
+.rname{font-size:25px;line-height:1.05}.rnote{font-size:15px;line-height:1.35;margin-top:4px}
+.cg{display:grid;grid-template-columns:repeat(3,44px);grid-auto-rows:44px;width:fit-content;margin:12px 0;padding:6px;background:#c6c6c6;box-shadow:inset 3px 3px 0 #fff,inset -3px -3px 0 #555}
+.cg div{display:grid;place-items:center;background:#8b8b8b;box-shadow:inset 3px 3px 0 #373737,inset -3px -3px 0 #fff}
+.cg i{width:30px;height:30px;display:grid;place-items:center}
+.cg i,.leg i{font:400 24px/1 "Jersey 15",sans-serif;box-shadow:inset 3px 3px 0 #ffffff66,inset -3px -3px 0 #00000055}
+.leg{font-size:15px;display:flex;flex-wrap:wrap;gap:6px 14px}.leg span{display:inline-flex;align-items:center;gap:6px}.leg i{width:24px;height:24px;display:grid;place-items:center;flex:none;font-size:19px}
+footer{background:#1b1b1f;color:#d9d6cf;text-align:center;padding:44px 16px;border-top:16px solid #2d2d33}footer img{width:220px}footer p{margin-top:8px}footer a{color:var(--or)}
+@media(max-width:1000px){html{scroll-padding-top:150px}.haut a:first-child{margin-left:0}
+aside{position:sticky;top:0;left:0;width:auto;padding:0;height:0;z-index:8}
+aside{top:66px;height:auto}.panneau{position:relative;top:0;margin:0;padding:8px 12px;max-height:calc(100vh - 80px);box-shadow:0 4px 0 var(--bord)}.panneau::before{display:none}
+.cherche{display:grid;grid-template-columns:1fr auto;gap:8px}#chap{display:block}#nav{display:none}.ouvert #nav{display:grid;grid-template-columns:1fr 1fr}#nav a{padding:10px 8px}
+.band{padding:72px 16px 60px}}
+@media(max-width:600px){body{font-size:16px}.sky{height:370px}.soleil,.sky .nu:nth-of-type(n+2){display:none}.sol i,.sol img,.nu{display:none}.fams{grid-template-columns:repeat(3,minmax(0,1fr));row-gap:24px}.fams img{max-height:100px}.fams b{font-size:20px}th,td{padding:8px 10px}.sh{font-size:30px}}
+@media(prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}.sol i{animation:t 24s linear infinite}.nu{animation:n 60s ease-in-out infinite alternate}.saute{animation:s 1.6s steps(4) infinite alternate}@keyframes t{to{rotate:360deg}}@keyframes n{to{transform:translateX(120px)}}@keyframes s{to{transform:translateY(-8px)}}}
+</style>
+</head>
+<body>
+<nav class="haut" aria-label="Site"><div><a href="/">Accueil du site</a><a href="/#nouveautes">Nouveautés</a><a href="/#familiers">Familiers</a><a href="/#grades">Grades</a><a href="/wiki.html" aria-current="page">Wiki</a><a href="/#download">Télécharger</a></div></nav>
+<header class="sky">
+  <span class="soleil"></span>
+  <img class="nu" src="/img/nuage1.png" alt="" style="left:16%;top:56px;width:240px"><img class="nu" src="/img/nuage2.png" alt="" style="right:12%;top:36px;width:176px">
+  <div><a href="/"><img class="logo" src="/img/logo.png" width="585" height="116" alt="Farmoria, retour à l'accueil"></a><h1>Le wiki</h1></div>
+  <div class="sol" aria-hidden="true"><i></i><img class="saute" src="/img/f_renardeau.png" alt="" style="left:41%;width:6%"></div>
+</header>
+<div class="wiki">
+<aside><div class="panneau"><div class="cherche"><input id="q" type="search" placeholder="Chercher…" aria-label="Chercher dans le wiki" autocomplete="off"><button type="button" id="chap" aria-expanded="false" aria-controls="nav">Chapitres</button></div><nav id="nav" aria-label="Chapitres"><a href="#accueil">Bienvenue</a><a href="#nouveautes">Nouveautés 2.1.80</a><a href="#demarrer">Bien démarrer</a><a href="#metiers">Les 3 métiers</a><a href="#xp">L'XP des métiers</a><a href="#minerais">Minerais et blocs</a><a href="#portail">Portail de Mine</a><a href="#outils">Outils et armures</a><a href="#pommes">Pommes enchantées</a><a href="#sacs">Sacs à dos</a><a href="#familiers">Familiers</a><a href="#pass">Pass de saison</a><a href="#factions">Factions</a><a href="#roue">Roue et box</a><a href="#grades">Grades</a><a href="#farm">Matériel de farm</a><a href="#objets">Objets spéciaux</a><a href="#modules">Grinder et modules</a><a href="#rangement">Tiroirs</a><a href="#combat">Combat</a><a href="#economie">Économie</a><a href="#commandes">Commandes</a><a href="#touches">Touches et écrans</a><a href="#compte">Compte et homes</a></nav></div></aside>
+<main>
+<div class="band herbe" data-n="herbe">
+<section id="accueil">
+<h2><img class="ic" src="/img/i_sac.png" width="48" height="48" alt="">Bienvenue</h2>
+<div class="bois">
+<p>Bienvenue sur <b>Farmoria</b>, un serveur de farm moddé (Minecraft <b>1.8.9</b>) où tu montes <b>3 métiers</b> jusqu'au niveau 100, craftes des objets uniques, fondes ta <b>faction</b>, avances dans le <b>pass de saison</b>, collectionnes des <b>familiers</b> et tentes ta chance à la <b>roue de la fortune</b>.</p>
+</div>
+<div class="grid">
+<div class="bois"><h3>Rejoindre avec le launcher</h3><ol><li>Télécharge <a href="https://raw.githubusercontent.com/sam349b/farmoria/main/web/Farmoria-Launcher.zip"><b>Farmoria-Launcher.zip</b></a>.</li><li>Clic droit dessus, puis « Extraire tout ».</li><li>Double-clique sur <code>Lancer-Farmoria.cmd</code>, puis sur <b>Jouer</b>.</li></ol><p>Il installe tout, se met à jour et te connecte au serveur. Il faut <b>Java 8</b> : si tu ne l'as pas, prends Temurin 8 sur <a href="https://adoptium.net">adoptium.net</a>.</p></div>
+<div class="bois"><h3>Rejoindre à la main</h3><p>Avec MultiMC, Prism ou le launcher officiel : Minecraft 1.8.9 et Forge, le mod dans le dossier <code>mods</code>, puis Multijoueur, Ajouter un serveur : <code>farmoria.mine.fun</code>.</p><p>Ton jeu et le serveur doivent avoir la <b>même version</b> du mod. Le launcher s'en occupe tout seul.</p></div>
+</div>
+</section>
+
+<section id="nouveautes">
+<h2><img class="ic" src="/img/i_cadeau.png" width="48" height="48" alt="">Nouveautés 2.1.80</h2>
+<p><span class="ver">2.1.80</span> &nbsp;En ligne depuis le 28 décembre 2026.</p>
+<div class="grid">
+<div class="bois"><h3>Interfaces</h3><p>Tous les écrans ont été refaits, avec un décor qui suit la vraie heure de la journée. <a href="#touches">Voir</a></p></div>
+<div class="bois"><h3>Pass de saison</h3><p>10 quêtes, 30 paliers, 30 jours et un familier exclusif. <a href="#pass">Voir</a></p></div>
+<div class="bois"><h3>Factions</h3><p>Nouvelle interface, 10 niveaux, coffre commun, quête du jour et KOTH. <a href="#factions">Voir</a></p></div>
+<div class="bois"><h3>Familiers</h3><p>Nouveau look en cubes et 12 compétences à débloquer. <a href="#familiers">Voir</a></p></div>
+<div class="bois"><h3>Farm</h3><p>Totem de fertilité, 3 semoirs, cisaille à graines, touche lumière. <a href="#farm">Voir</a></p></div>
+<div class="bois"><h3>Objets</h3><p>Vendeur à 4 cases, Capuche de l'Ombre, minerais de réparation et aléatoire. <a href="#objets">Voir</a></p></div>
+<div class="bois"><h3>Métiers</h3><p>XP mieux répartie, bonus de grade affiché, XP x2 surprise chaque semaine. <a href="#metiers">Voir</a></p></div>
+<div class="bois"><h3>Combat</h3><p>Anti-déco, pas de téléportation en combat, potions désactivées. <a href="#combat">Voir</a></p></div>
+<div class="bois"><h3>Corrections</h3><p>Le jeton de box gagné à la roue n'est plus perdu, le portail de Mine marche de tous les côtés, un seul écran de réglage du HUD.</p></div>
+</div>
+</section>
+
+<section id="demarrer">
+<h2><img class="ic" src="/img/i_guide.png" width="48" height="48" alt="">Bien démarrer</h2>
+<div class="grid">
+<div class="bois"><h3>Premiers pas</h3><p>Crée ton compte avec <code>/register &lt;mdp&gt; &lt;mdp&gt;</code>. Utilise <code>/rtp</code> pour partir en nature (5 tp), ou <code>/minage</code> pour la mine publique. <code>/daily</code> pour la récompense du jour, <code>/kit</code> pour les kits de métier.</p></div>
+<div class="bois"><h3>Protéger ta base</h3><p>Crée ta faction avec <code>/f create &lt;nom&gt;</code> (tu peux y être seul), protège le chunk où tu es avec <code>/f claim</code>, puis reviens chez toi avec <code>/sethome</code> puis <code>/home</code>.</p></div>
+<div class="bois"><h3>Gagner de l'argent</h3><p>Farme avec tes métiers, vends au serveur <code>/shop</code> (<b>K</b>) ou aux joueurs <code>/market</code> (<b>L</b>).</p></div>
+<div class="bois"><h3>Le guide en jeu</h3><p>Un <b>guide book</b> est craftable (livre + lingot d'azurite) pour l'essentiel à tout moment.</p></div>
+<div class="bois"><h3>Monte tes métiers</h3><p>Jusqu'au niveau 10, toute l'XP de métier est <b>doublée</b>. Tous les 5 niveaux, tu gagnes un jeton de roue. <a href="#xp">Voir l'XP</a></p></div>
+</div>
+</section>
+</div>
+
+<div class="band ble" data-n="ble" style="--b:url(/img/b_herbe.png)">
+<section id="metiers">
+<h2><img class="ic" src="/img/i_houe.png" width="48" height="48" alt="">Les 3 métiers</h2>
+<p>Chaque métier se monte <b>jusqu'au niveau 100</b> (suivi avec <code>/niveaux</code>). Tous les <b>5 niveaux</b>, tu gagnes un <b>jeton de roue de la fortune</b>.</p>
+<div class="grid">
+<div class="bois"><h3><span class="tag t-az">MINEUR</span></h3><p>Mine les minerais (mine publique <code>/minage</code> ou <a href="#portail">Portail de Mine</a>). Débloque la pioche ascendante et les bonus de minage.</p></div>
+<div class="bois"><h3><span class="tag t-so">FARMER</span></h3><p>Cultive et récolte. Au <b>niveau 5</b> : la <b>Farmland</b> (<code>/farmland</code>) et la terre fertile.</p></div>
+<div class="bois"><h3><span class="tag t-ru">HUNTER</span></h3><p>Chasse les mobs. Débloque la boussole de hunter, les talismans et les outils de spawner.</p></div>
+</div>
+<h3 class="sh">Ce que tu débloques</h3>
+<p><span class="tag t-az">Mineur</span></p>
+<div class="tw"><table>
+<tr><th>Niveau</th><th>Déblocage</th></tr>
+<tr><td>1</td><td>Charbon, fer</td></tr>
+<tr><td>5</td><td>Or, redstone, lapis</td></tr>
+<tr><td>8</td><td>Diamant</td></tr>
+<tr><td>10</td><td>Azurite</td></tr>
+<tr><td>25</td><td>Rubellite</td></tr>
+<tr><td>40</td><td>Obscurium</td></tr>
+<tr><td>45</td><td>Portail de Mine</td></tr>
+<tr><td>70</td><td>Solarite</td></tr>
+</table></div>
+<p><span class="tag t-so">Farmer</span></p>
+<div class="tw"><table>
+<tr><th>Niveau</th><th>Déblocage</th></tr>
+<tr><td>2</td><td>Houe en rubellite</td></tr>
+<tr><td>5</td><td>Terre fertile, /farmland</td></tr>
+<tr><td>15</td><td>Houe en azurite</td></tr>
+<tr><td>20</td><td>Graine d'azurite, semoir en azurite, cisaille à graines</td></tr>
+<tr><td>40</td><td>Graine et semoir en rubellite, double récolte 10 %</td></tr>
+<tr><td>50</td><td>Totem de fertilité, talisman de graines</td></tr>
+<tr><td>60</td><td>Graine et semoir en obscurium</td></tr>
+<tr><td>70</td><td>Houe en obscurium</td></tr>
+<tr><td>80</td><td>Double récolte 25 %</td></tr>
+<tr><td>100</td><td>Houe ultime</td></tr>
+</table></div>
+<p><span class="tag t-ru">Hunter</span></p>
+<div class="tw"><table>
+<tr><th>Niveau</th><th>Déblocage</th></tr>
+<tr><td>15</td><td>Spawner, marteau de spawner</td></tr>
+<tr><td>20</td><td>Butin +10 %</td></tr>
+<tr><td>30</td><td>Boussole du chasseur</td></tr>
+<tr><td>45</td><td>Autoclick</td></tr>
+<tr><td>50</td><td>Talisman de chasseur</td></tr>
+<tr><td>60</td><td>Butin +25 %</td></tr>
+<tr><td>80</td><td>+15 % de dégâts</td></tr>
+<tr><td>90</td><td>Bonus Nether et End</td></tr>
+<tr><td>100</td><td>Arme ultime</td></tr>
+</table></div>
+<div class="grid">
+<div class="bois"><h3>L'XP des métiers</h3><p>Elle est répartie du niveau 1 à 100 : les derniers niveaux demandent moins, ceux du milieu un peu plus. Ton niveau et ton pourcentage ont été gardés. La pop-up d'XP montre le bonus de ton grade.</p></div>
+<div class="bois"><h3>XP x2 surprise</h3><p>Une fois par semaine, l'XP est doublée pendant <b>2 h</b>, à un moment au hasard. Le serveur l'annonce dans le chat.</p></div>
+</div>
+</section>
+
+<section id="xp">
+<h2><img class="ic" src="/img/i_sablier.png" width="48" height="48" alt="">L'XP des métiers</h2>
+<p>Tu gagnes de l'XP en faisant l'activité du métier : miner, récolter, tuer.</p>
+<div class="grid">
+<div class="bois"><h3>Bonus de début</h3><p>Jusqu'au <b>niveau 10</b>, toute l'XP est <b>doublée</b>.</p></div><div class="bois"><h3>Niveau requis</h3><p>Sous le niveau indiqué, la cible ne donne <b>pas d'XP</b>.</p></div><div class="bois"><h3>Trop facile pour toi</h3><p>À plus de <b>20 niveaux</b> au-dessus, l'XP baisse de 3 % par niveau, sans descendre sous la <b>moitié</b>.</p></div>
+</div>
+<h3 class="sh">XP du mineur</h3>
+<p class="note">Le fer, l'or et les 4 minerais de Farmoria donnent leur XP quand tu les fais fondre. Les autres, quand tu les casses.</p>
+<div class="tw"><table>
+<tr><th>Minerai</th><th>XP</th><th>Niveau requis</th></tr>
+<tr><td>Pierre</td><td>0,5</td><td>1</td></tr>
+<tr><td>Charbon</td><td>5</td><td>1</td></tr>
+<tr><td>Lingot de fer</td><td>15</td><td>1</td></tr>
+<tr><td>Lingot d'or</td><td>25</td><td>5</td></tr>
+<tr><td>Redstone, lapis</td><td>30</td><td>5</td></tr>
+<tr><td>Diamant</td><td>45</td><td>8</td></tr>
+<tr><td>Minerais de réparation et aléatoire</td><td>45</td><td>8</td></tr>
+<tr><td><span class="tag t-az">Azurite</span></td><td>110</td><td>10</td></tr>
+<tr><td><span class="tag t-ru">Rubellite</span></td><td>175</td><td>25</td></tr>
+<tr><td><span class="tag t-ob">Obscurium</span></td><td>330</td><td>40</td></tr>
+<tr><td><span class="tag t-so">Solarite</span></td><td>450</td><td>70</td></tr>
+</table></div>
+<h3 class="sh">XP du farmer</h3>
+<p class="note">La culture doit être mûre. Les citrouilles et pastèques posées à la main ne donnent rien.</p>
+<div class="tw"><table>
+<tr><th>Culture</th><th>XP</th><th>Niveau requis</th></tr>
+<tr><td>Blé, carotte, patate</td><td>10</td><td>1</td></tr>
+<tr><td>Citrouille, pastèque</td><td>15</td><td>1</td></tr>
+<tr><td>Cacao</td><td>20</td><td>1</td></tr>
+<tr><td>Culture d'<span class="tag t-az">azurite</span></td><td>150</td><td>20</td></tr>
+<tr><td>Culture de <span class="tag t-ru">rubellite</span></td><td>300</td><td>40</td></tr>
+<tr><td>Culture d'<span class="tag t-ob">obscurium</span></td><td>630</td><td>60</td></tr>
+</table></div>
+<p class="note">Les graines d'azurite, de rubellite et d'obscurium se trouvent dans les hautes herbes.</p>
+<h3 class="sh">XP du hunter</h3>
+<div class="tw"><table>
+<tr><th>Cible</th><th>XP</th><th>Niveau requis</th></tr>
+<tr><td>Poule, lapin</td><td>2</td><td>1</td></tr>
+<tr><td>Cochon, mouton, vache</td><td>3</td><td>1</td></tr>
+<tr><td>Cheval sauvage</td><td>5</td><td>1</td></tr>
+<tr><td>Poisson pêché</td><td>12</td><td>1</td></tr>
+<tr><td>Zombie</td><td>20</td><td>1</td></tr>
+<tr><td>Squelette, araignée</td><td>25</td><td>3</td></tr>
+<tr><td>Creeper, araignée venimeuse</td><td>30</td><td>5</td></tr>
+<tr><td>Sorcière</td><td>50</td><td>10</td></tr>
+<tr><td>Blaze, Enderman</td><td>50</td><td>15</td></tr>
+<tr><td>Ghast</td><td>60</td><td>20</td></tr>
+<tr><td>Wither squelette</td><td>80</td><td>25</td></tr>
+<tr><td>Wither</td><td>760</td><td>40</td></tr>
+</table></div>
+<p class="note">Dès le niveau 15, pose des spawners pour un farm régulier. Le zombie cochon ne donne pas d'XP.</p>
+</section>
+</div>
+
+<div class="band mine" data-n="mine" style="--b:url(/img/b_ble.png)">
+<section id="minerais">
+<h2><img class="ic" src="/img/i_lingot.png" width="48" height="48" alt="">Minerais et blocs</h2>
+<p>4 minerais exclusifs. <b>Fais fondre le minerai au four</b> pour obtenir le lingot. Compacte ensuite en blocs.</p>
+<div class="tw"><table>
+<tr><th>Minerai</th><th>Rôle</th></tr>
+<tr><td><span class="tag t-az">Azurite</span></td><td>Entrée de gamme : outils, pommes, sacs, armure de voyage.</td></tr>
+<tr><td><span class="tag t-ru">Rubellite</span></td><td>Valeur (spawn non réduit en mine) : cœur du familier.</td></tr>
+<tr><td><span class="tag t-ob">Obscurium</span></td><td>Haut de gamme : Grinder, aimant, talismans.</td></tr>
+<tr><td><span class="tag t-so">Solarite</span></td><td>Le plus rare, enfoui dans la roche : meilleurs sacs, objets de fin.</td></tr>
+</table></div>
+<div class="grid">
+<div class="bois"><h3>Minerai de réparation</h3><p>Il donne des pépites. <b>9 pépites = 1 lingot</b>, qui rend <b>25 %</b> de solidité à un objet dans une enclume.</p></div>
+<div class="bois"><h3>Minerai aléatoire</h3><p>Il donne un minerai au hasard, du charbon à la solarite.</p></div>
+</div>
+<div class="recs" data-cat="minerais"></div>
+</section>
+
+<section id="portail">
+<h2><img class="ic" src="/img/i_asc.png" width="48" height="48" alt="">Portail de Mine</h2>
+<p>Il ouvre une dimension où les minerais que tu casses rapportent <b>1,5 fois plus</b>. Le <code>/rtp</code> y est illimité, et tout le monde peut entrer.</p>
+<div class="grid">
+<div class="bois"><h3>1. Construis le cadre</h3><p>Un rectangle fermé en <b>obsidienne de portail</b>, comme pour le Nether. Prends un intérieur de <b>2x3</b> (6 cases).</p></div><div class="bois"><h3>2. Pose le pupitre</h3><p>Mets le <b>pupitre d'allumage</b> juste à côté du cadre. Il faut être <b>Mineur niveau 45</b>.</p></div><div class="bois"><h3>3. Allume-le</h3><p>Clic droit sur le pupitre avec des <b>blocs d'obscurium</b> : <b>15 par case</b>, donc 90 pour un intérieur de 2x3. Il reste ouvert <b>4 h</b>.</p></div><div class="bois"><h3>4. Entre et mine</h3><p>Traverse le portail. Un portail de retour te ramène, et <code>/dimension</code> aussi.</p></div><div class="bois"><h3>5. Recharge</h3><p>Après 4 h, le portail s'endort mais ne casse pas. Clic droit dessus avec des blocs d'obscurium, toujours 15 par case.</p></div>
+</div>
+<div class="recs" data-cat="portail"></div>
+</section>
+
+<section id="outils">
+<h2><img class="ic" src="/img/i_pioche.png" width="48" height="48" alt="">Outils et armures</h2>
+<p>Chaque minerai donne une panoplie d'outils (le lingot <code>I</code> = azurite, rubellite, obscurium ou solarite). Les recettes sont celles de Minecraft. La solarite n'a pas de houe.</p>
+<div class="recs" data-cat="outils"></div>
+<h3 class="sh">Armures de minerai</h3>
+<p>Casque, plastron, jambières et bottes se craftent comme dans Minecraft, avec les lingots des 4 minerais.</p>
+<h3 class="sh">Armure de voyage</h3>
+<p class="note">Une armure légère : chaque pièce portée te fait courir 10 % plus vite.</p>
+<div class="recs" data-cat="armure"></div>
+</section>
+</div>
+
+<div class="band terre" data-n="terre" style="--b:url(/img/b_mine.png)">
+<section id="pommes">
+<h2><img class="ic" src="/img/i_pomme.png" width="48" height="48" alt="">Pommes enchantées</h2>
+<p><b>Niveau 1</b> = lingot + pomme. <b>Niveau 2</b> = bloc + pomme (effet <b>doublé</b>, durée plus longue).</p>
+<div class="tw"><table>
+<tr><th>Pomme</th><th>Effet (niv. 1)</th></tr>
+<tr><td><span class="tag t-az">Azurite</span></td><td>Vitesse : 2 min</td></tr>
+<tr><td><span class="tag t-ru">Rubellite</span></td><td>Force : 1 min</td></tr>
+<tr><td><span class="tag t-ob">Obscurium</span></td><td>Résistance + Résistance au feu : 1 min</td></tr>
+<tr><td>Ultime</td><td>Régén. + Résistance + Force + Vitesse + Absorption</td></tr>
+</table></div>
+<div class="recs" data-cat="pommes"></div>
+</section>
+
+<section id="sacs">
+<h2><img class="ic" src="/img/i_sac.png" width="48" height="48" alt="">Sacs à dos</h2>
+<p>Inventaire portable (clic droit pour ouvrir). L'amélioration <b>garde le contenu</b> : sac précédent au centre + 8 lingots du minerai suivant.</p>
+<div class="tw"><table>
+<tr><th>Sac</th><th>Cases</th></tr>
+<tr><td><span class="tag t-az">Azurite</span></td><td>9</td></tr>
+<tr><td><span class="tag t-ru">Rubellite</span></td><td>18</td></tr>
+<tr><td><span class="tag t-ob">Obscurium</span></td><td>27</td></tr>
+<tr><td><span class="tag t-so">Solarite</span></td><td>36</td></tr>
+</table></div>
+<div class="recs" data-cat="sacs"></div>
+</section>
+</div>
+
+<div class="band foret" data-n="foret" style="--b:url(/img/b_terre.png)">
+<section id="familiers">
+<h2>Familiers</h2>
+<p>Un compagnon qui te suit et donne des <b>bonus passifs</b>. Invoque-le avec l'<b>œuf de familier</b> (<b>usage unique</b>, se casse après). Interface : touche <b>B</b> ou onglet de l'inventaire.</p>
+<ul class="fams"><li><b>Renardeau</b><img src="/img/f_renardeau.png" alt="" loading="lazy" width="162" height="149"></li><li><b>Germinou</b><img src="/img/f_germinou.png" alt="" loading="lazy" width="138" height="173"></li><li><b>Draconnet</b><img src="/img/f_draconnet.png" alt="" loading="lazy" width="222" height="182"></li><li><b>Hibou du Vide</b><img src="/img/f_hibou.png" alt="" loading="lazy" width="121" height="173"></li><li class=vole><b>Guêpe Solaire</b><img src="/img/f_guepe.png" alt="" loading="lazy" width="173" height="119"></li><li><b>Kitsune</b><img src="/img/f_kitsune.png" alt="" loading="lazy" width="190" height="188"></li></ul>
+<p class="note">Le familier de base est le Renardeau. Les cinq autres se gagnent à la roue, puis se choisissent dans l'interface. Un septième, le <b>Renard Polaire</b>, est réservé au dernier palier du <a href="#pass">pass de saison</a>.</p>
+<div class="grid">
+<div class="bois"><h3>Niveaux</h3><p>Il monte jusqu'au <b>niveau 20</b> tant qu'il est invoqué.</p></div>
+<div class="bois"><h3>2 compétences à la fois</h3><p>La première place est ouverte dès le niveau 1, la deuxième au <b>niveau 5</b>. Tu changes quand tu veux dans l'écran du familier (touche <code>B</code>).</p></div>
+<div class="bois"><h3>Passives et actives</h3><p>Une passive marche toute seule. Une active se déclenche avec <code>R</code> ou <code>F</code>, puis se recharge.</p></div>
+<div class="bois"><h3>Sur l'épaule</h3><p>Il se pose sur ton épaule, te suit en téléportation et en dimension, et ne se perd jamais.</p></div>
+</div>
+<img class="shot" src="/img/competences.jpg" width="1200" height="864" loading="lazy" alt="Le menu des compétences du familier">
+<h3 class="sh">Compétences passives</h3>
+<div class="tw"><table>
+<tr><th>Compétence</th><th>Métier</th><th>Niveau</th><th>Effet</th></tr>
+<tr><td><b>Hâte</b></td><td><span class="tag t-az">Mineur</span></td><td>1 (II au 10)</td><td>Tu mines plus vite</td></tr>
+<tr><td><b>Filon</b></td><td><span class="tag t-az">Mineur</span></td><td>6</td><td>10 % de chances d'avoir 1 minerai en plus</td></tr>
+<tr><td><b>Vitesse</b></td><td><span class="tag t-so">Farmer</span></td><td>5 (II au 15)</td><td>Tu cours plus vite</td></tr>
+<tr><td><b>Moisson</b></td><td><span class="tag t-so">Farmer</span></td><td>8</td><td>+10 % de double récolte</td></tr>
+<tr><td><b>Griffes</b></td><td><span class="tag t-ru">Hunter</span></td><td>1 (II au 10)</td><td>+5 % de dégâts aux monstres, puis +10 %</td></tr>
+<tr><td><b>Butin</b></td><td><span class="tag t-ru">Hunter</span></td><td>6</td><td>+10 % de butin sur les monstres</td></tr>
+</table></div>
+<h3 class="sh">Compétences actives</h3>
+<div class="tw"><table>
+<tr><th>Compétence</th><th>Métier</th><th>Niveau</th><th>Effet</th><th>Durée</th><th>Recharge</th></tr>
+<tr><td><b>Frénésie</b></td><td><span class="tag t-az">Mineur</span></td><td>8</td><td>Minage ultra rapide</td><td>10 s</td><td>2 min</td></tr>
+<tr><td><b>Peau de lave</b></td><td><span class="tag t-az">Mineur</span></td><td>16</td><td>La lave ne te brûle plus</td><td>30 s</td><td>3 min</td></tr>
+<tr><td><b>Replantage</b></td><td><span class="tag t-so">Farmer</span></td><td>1</td><td>Récolte et replante tout autour de toi</td><td>—</td><td>30 min</td></tr>
+<tr><td><b>Festin</b></td><td><span class="tag t-so">Farmer</span></td><td>14</td><td>Remplit ta faim</td><td>—</td><td>5 min</td></tr>
+<tr><td><b>Vampire</b></td><td><span class="tag t-ru">Hunter</span></td><td>10</td><td>Tes coups te soignent</td><td>10 s</td><td>1 min 30</td></tr>
+<tr><td><b>Carapace</b></td><td><span class="tag t-ru">Hunter</span></td><td>18</td><td>Résistance II</td><td>10 s</td><td>2 min</td></tr>
+</table></div>
+<div class="recs" data-cat="familier"></div>
+</section>
+</div>
+
+<div class="band neige" data-n="neige" style="--b:url(/img/b_foret.png)">
+<section id="pass">
+<h2><img class="ic" src="/img/i_cadeau.png" width="48" height="48" alt="">Pass de saison</h2>
+<p>Une saison dure <b>30 jours</b>. Tout le monde a les <b>mêmes 10 longues quêtes</b>, mais l'avancée est personnelle. Chaque quête a 3 étapes, et <b>1 étape = 1 palier</b>. Ouvre-le avec <code>/pass</code> ou son onglet dans l'inventaire.</p>
+<img class="shot" src="/img/pass.jpg" width="1000" height="620" loading="lazy" alt="L'écran du pass de saison">
+<h3 class="sh">Les 10 quêtes</h3>
+<div class="tw"><table>
+<tr><th>Quête</th><th>Étape 1</th><th>Étape 2</th><th>Étape 3</th></tr>
+<tr><td>Casser de la pierre</td><td>10 000</td><td>25 000</td><td>50 000</td></tr>
+<tr><td>Miner du charbon</td><td>1 000</td><td>3 000</td><td>6 000</td></tr>
+<tr><td>Miner du diamant</td><td>250</td><td>750</td><td>2 000</td></tr>
+<tr><td>Récolter du blé</td><td>4 000</td><td>12 000</td><td>25 000</td></tr>
+<tr><td>Récolter des carottes</td><td>2 000</td><td>7 000</td><td>15 000</td></tr>
+<tr><td>Récolter des patates</td><td>2 000</td><td>7 000</td><td>15 000</td></tr>
+<tr><td>Tuer des zombies</td><td>1 000</td><td>3 000</td><td>6 000</td></tr>
+<tr><td>Tuer des squelettes</td><td>1 000</td><td>3 000</td><td>6 000</td></tr>
+<tr><td>Tuer des araignées</td><td>500</td><td>2 000</td><td>4 000</td></tr>
+<tr><td>Tuer des sorcières</td><td>500</td><td>1 500</td><td>4 000</td></tr>
+</table></div>
+<h3 class="sh">Les récompenses</h3>
+<div class="grid">
+<div class="bois"><h3>Tout au long du pass</h3><p>Jetons de roue et de box, lingots, engrais à graines, argent et cadeaux d'hiver à ouvrir.</p></div>
+<div class="bois"><h3>Sablier d'XP</h3><p>+25 % d'XP dans tous les métiers pendant <b>1 h de jeu</b>.</p></div>
+<div class="bois"><h3>Style</h3><p>Deux titres pour le chat (Frileux et Roi de l'Hiver) et une traînée de flocons.</p></div>
+<div class="bois"><h3>Palier 30</h3><p>Le <b>Renard Polaire</b>, un familier qui ne se gagne que dans le pass.</p></div>
+</div>
+</section>
+</div>
+
+<div class="band pre" data-n="pre" style="--b:url(/img/b_neige.png)">
+<section id="factions">
+<h2>Factions</h2>
+<p>C'est avec ta faction que tu <b>protèges tes terres</b>. Tu peux y être seul ou à plusieurs. Tout se fait dans l'interface : touche <code>J</code> ou <code>/f</code>. Tes anciens terrains <code>/claim</code> restent protégés.</p>
+<img class="shot" src="/img/factions.jpg" width="1280" height="960" loading="lazy" alt="L'interface de faction">
+<div class="grid">
+<div class="bois"><h3>Niveaux 1 à 10</h3><p>Payés avec l'argent de la banque. Chaque niveau ajoute 1 place, 2 chunks, des cases de coffre et +5 % sur la quête du jour.</p></div>
+<div class="bois"><h3>Coffre commun</h3><p><code>/f open</code>. Il grandit avec le niveau, jusqu'à deux pages.</p></div>
+<div class="bois"><h3>Quête du jour</h3><p>À faire ensemble. La récompense va dans la banque.</p></div>
+<div class="bois"><h3>KOTH</h3><p>Pendant l'événement, tenez la zone <b>5 minutes</b> pour gagner <b>10 000 $</b>. <code>/koth</code> pour savoir où en est le prochain.</p></div>
+</div>
+<h3 class="sh">Prix des niveaux</h3>
+<div class="tw"><table>
+<tr><th>Niveau</th><th>Prix</th><th>Places</th><th>Chunks bonus</th><th>Coffre</th></tr>
+<tr><td>1</td><td>—</td><td>10</td><td>+0</td><td>9 cases</td></tr>
+<tr><td>2</td><td>5 000 $</td><td>11</td><td>+2</td><td>18 cases</td></tr>
+<tr><td>3</td><td>10 000 $</td><td>12</td><td>+4</td><td>27 cases</td></tr>
+<tr><td>4</td><td>20 000 $</td><td>13</td><td>+6</td><td>36 cases</td></tr>
+<tr><td>5</td><td>35 000 $</td><td>14</td><td>+8</td><td>45 cases</td></tr>
+<tr><td>6</td><td>55 000 $</td><td>15</td><td>+10</td><td>54 cases</td></tr>
+<tr><td>7</td><td>80 000 $</td><td>16</td><td>+12</td><td>63 cases</td></tr>
+<tr><td>8</td><td>120 000 $</td><td>17</td><td>+14</td><td>72 cases</td></tr>
+<tr><td>9</td><td>175 000 $</td><td>18</td><td>+16</td><td>90 cases</td></tr>
+<tr><td>10</td><td>250 000 $</td><td>19</td><td>+18</td><td>108 cases</td></tr>
+</table></div>
+<h3 class="sh">Commandes de faction</h3>
+<div class="tw"><table>
+<tr><th>Commande</th><th>Rôle</th></tr>
+<tr><td><code>/f create &lt;nom&gt;</code></td><td>Créer ta faction</td></tr>
+<tr><td><code>/f invite</code> · <code>join</code> · <code>leave</code> · <code>kick</code></td><td>Gérer les membres</td></tr>
+<tr><td><code>/f promote</code> · <code>demote</code> · <code>owner &lt;joueur&gt;</code></td><td>Changer les grades, donner la faction</td></tr>
+<tr><td><code>/f claim</code> · <code>unclaim</code></td><td>Prendre ou rendre le chunk où tu es</td></tr>
+<tr><td><code>/f sethome</code> · <code>/f home</code></td><td>Le home de faction</td></tr>
+<tr><td><code>/f map on</code> · <code>off</code></td><td>La mini-carte des territoires</td></tr>
+<tr><td><code>/f ally</code> · <code>enemy</code> · <code>neutral &lt;faction&gt;</code></td><td>Diplomatie</td></tr>
+<tr><td><code>/f deposit</code> · <code>withdraw &lt;montant&gt;</code></td><td>La banque</td></tr>
+<tr><td><code>/f setwarp</code> · <code>warp</code> · <code>delwarp &lt;nom&gt;</code></td><td>Les warps</td></tr>
+<tr><td><code>/f upgrade</code></td><td>Monter de niveau (chef)</td></tr>
+<tr><td><code>/f quete</code></td><td>La quête du jour</td></tr>
+<tr><td><code>/f c</code></td><td>Chat de faction</td></tr>
+<tr><td><code>/f help</code></td><td>Tout le reste</td></tr>
+</table></div>
+</section>
+</div>
+
+<div class="band ble" data-n="ble" style="--b:url(/img/b_pre.png)">
+<section id="roue">
+<h2><img class="ic" src="/img/i_jeton.png" width="48" height="48" alt="">Roue et box</h2>
+<p>Dépense un <b>jeton de roue</b> (1 tous les 5 niveaux de métier) pour tenter ta chance.</p>
+<div class="tw"><table>
+<tr><th>Gain</th><th>Détail</th></tr>
+<tr><td>Argent</td><td>50 $, 100 $, 250 $, 500 $, 1 000 $…</td></tr>
+<tr><td>Jackpot</td><td><b>10 000 $</b></td></tr>
+<tr><td>Jeton de box</td><td>À ouvrir avec <code>/box</code></td></tr>
+<tr><td>Skin de familier</td><td>Nouvelle apparence (une par une)</td></tr>
+</table></div>
+<h3 class="sh">Les box</h3>
+<p><code>/box</code> ouvre une vraie interface : les cartes défilent comme à la roue, et tes chances sont écrites en bas de l'écran.</p>
+<img class="shot" src="/img/box.jpg" width="960" height="620" loading="lazy" alt="Une box en cours d'ouverture">
+<div class="tw"><table>
+<tr><th>Rareté</th><th>Chance</th><th>Lots possibles</th></tr>
+<tr><td>Commun</td><td>60 %</td><td>16 lingots d'azurite, 8 lingots de rubellite, 32 steaks, 5 000 $</td></tr>
+<tr><td>Rare</td><td>30 %</td><td>8 lingots d'obscurium, module Fortune I, 64 steaks, 25 000 $</td></tr>
+<tr><td>Épique</td><td>9 %</td><td>4 lingots de solarite, module Fortune II, 100 000 $</td></tr>
+<tr><td>Légendaire</td><td>1 %</td><td>Un familier et 100 000 $. Si tu les as tous : module Fortune III et 250 000 $</td></tr>
+</table></div>
+<p class="note">Les grades Rubellien et au-dessus ont plus de chances d'avoir un lot légendaire.</p>
+</section>
+
+<section id="grades">
+<h2>Grades</h2>
+<p>Ils s'achètent en jeu avec <code>/boutique</code>, en <b>argent du serveur</b>, et se gardent pour toujours.</p>
+<div class="tw"><table>
+<tr><th>Grade</th><th>Prix</th><th>XP</th><th>Vente</th><th>Homes</th><th>En plus</th></tr>
+<tr><td><span class="tag t-az">Azurien</span></td><td>50 000 $</td><td>+5 %</td><td>+10 %</td><td>6</td><td>Pseudo et chat en couleur</td></tr>
+<tr><td><span class="tag t-ru">Rubellien</span></td><td>250 000 $</td><td>+10 %</td><td>+20 %</td><td>8</td><td><code>/ec</code>, <code>/feed</code>, <code>/heal</code>, téléportation instantanée, box VIP</td></tr>
+<tr><td><span class="tag t-ob">Obscurien</span></td><td>500 000 $</td><td>+15 %</td><td>+30 %</td><td>12</td><td><code>/nick</code>, particules</td></tr>
+<tr><td><span class="tag t-so">Solaritium</span></td><td>1 500 000 $</td><td>+20 %</td><td>+40 %</td><td>16</td><td>Box Légende, préfixe dans le chat</td></tr>
+</table></div>
+<p class="note">Chaque grade garde les avantages des précédents. Les pourcentages sont le total du grade, ils ne s'additionnent pas.</p>
+</section>
+</div>
+
+<div class="band herbe" data-n="herbe" style="--b:url(/img/b_ble.png)">
+<section id="farm">
+<h2><img class="ic" src="/img/i_semoir.png" width="48" height="48" alt="">Matériel de farm</h2>
+<h3 class="sh">Totem de fertilité</h3>
+<p>Farmer <b>niveau 50</b>. Les cultures poussent plus vite dans un carré de <b>9x9</b> autour de lui. Clic droit avec des <b>blocs d'obscurium</b> pour le remplir : 1 bloc = 36 min, 5 blocs = <b>3 h</b>. Une barre au-dessus montre le temps restant.</p>
+<img class="shot" src="/img/totem.jpg" width="1200" height="527" loading="lazy" alt="Le totem de fertilité">
+<img class="shot" src="/img/totem-barre.jpg" width="1000" height="276" loading="lazy" alt="La barre du totem : vide, à moitié, pleine">
+<h3 class="sh">Semoirs</h3>
+<p>Ils plantent tout un carré de terre fertile en un clic.</p>
+<div class="tw"><table>
+<tr><th>Semoir</th><th>Zone</th><th>Farmer</th><th>Utilisations</th></tr>
+<tr><td><span class="tag t-az">Azurite</span></td><td>3x3</td><td>20</td><td>1 000</td></tr>
+<tr><td><span class="tag t-ru">Rubellite</span></td><td>6x6</td><td>40</td><td>2 500</td></tr>
+<tr><td><span class="tag t-ob">Obscurium</span></td><td>9x9</td><td>60</td><td>5 000</td></tr>
+</table></div>
+<img class="shot" src="/img/semoirs.jpg" width="1200" height="400" loading="lazy" alt="Les zones des trois semoirs">
+<h3 class="sh">Cisaille à graines et lumière</h3>
+<div class="grid">
+<div class="bois"><h3>Cisaille à graines</h3><p>Farmer <b>niveau 20</b>. Coupe les hautes herbes en <b>3x3</b>, avec <b>3 fois plus de chances</b> d'y trouver une graine du mod.</p></div>
+<div class="bois"><h3>Touche O</h3><p>Affiche la lumière sur tes champs. Vert : ça pousse jour et nuit. Jaune : seulement le jour. Rouge : ça ne pousse pas.</p></div>
+</div>
+<img class="shot" src="/img/lumiere.jpg" width="900" height="506" loading="lazy" alt="La lumière affichée sur un champ">
+<div class="recs" data-cat="farm"></div>
+</section>
+</div>
+
+<div class="band mine" data-n="mine" style="--b:url(/img/b_herbe.png)">
+<section id="objets">
+<h2><img class="ic" src="/img/i_capuche.png" width="48" height="48" alt="">Objets spéciaux</h2>
+<div class="grid">
+<div class="bois"><img class="shot" src="/img/vendeur.jpg" width="560" height="560" loading="lazy" alt="Les quatre cases du vendeur portable">
+<h3>Vendeur portable</h3><p>Clic droit pour choisir jusqu'à <b>4 objets</b>. Garde-le dans ton inventaire : ils se vendent tout seuls au prix du shop.</p></div>
+<div class="bois"><img class="shot" src="/img/capuche.jpg" width="1000" height="418" loading="lazy" alt="Avec la capuche, le pseudo disparaît">
+<h3>Capuche de l'Ombre</h3><p>Cache ton pseudo et ta vie au-dessus de ta tête. Elle protège comme un casque en fer.</p></div>
+<div class="bois"><h3>Poubelle</h3><p>Clic droit pour jeter l'objet que tu tiens. Si tu branches un entonnoir dessus, elle le vide sans arrêt.</p></div><div class="bois"><h3>Autoclick</h3><p>Dès <b>Hunter 45</b>, touche <code>V</code> : vise un monstre et tu le frappes tout seul, 8 fois par seconde. Sans effet sur les joueurs.</p></div><div class="bois"><h3>Ton affichage à l'écran</h3><p>Touches, clics, armure, solidité, détecteur de spawner, pop-up d'XP : déplace tout avec la touche <code>Début</code>.</p></div><div class="bois"><h3>Baguette de construction</h3><p>Pose jusqu'à 9, 25, 49 ou 81 blocs d'un coup, selon le minerai.</p></div></div>
+<div class="recs" data-cat="objets"></div>
+</section>
+
+<section id="modules">
+<h2>Grinder et modules</h2>
+<p>Le <b>Grinder</b> est une station pour traiter les minerais haut de gamme. On l'améliore avec des <b>modules</b> (les F1→F2→F3 se craftent en chaîne). Il a sa propre interface de forge : verse de la <b>lave</b> au centre pour le chauffer.</p>
+<img class="shot" src="/img/grinder.jpg" width="1100" height="421" loading="lazy" alt="L'interface du Grinder, froide puis chaude">
+
+<div class="grid"><div class="bois"><h3>Fabriquer un marteau</h3><p>Fais fondre des lingots, puis coule-les dans un <b>patron</b> du même minerai. Les marteaux en obscurium et solarite ne se font qu'ici.</p></div><div class="bois"><h3>L'améliorer</h3><p>Mets le marteau et un module dans le Grinder. Seuls ceux en obscurium et solarite s'améliorent. Le module Vitesse va sur l'obscurium.</p></div></div>
+<div class="recs" data-cat="modules"></div>
+</section>
+
+<section id="rangement">
+<h2>Tiroirs</h2>
+<p>Les <b>tiroirs (drawers)</b> stockent un même objet en très grande quantité. Améliorables et verrouillables avec la clé.</p>
+<div class="recs" data-cat="rangement"></div>
+</section>
+</div>
+
+<div class="band terre" data-n="terre" style="--b:url(/img/b_mine.png)">
+<section id="combat">
+<h2><img class="ic" src="/img/i_epee.png" width="48" height="48" alt="">Combat</h2>
+<div class="grid">
+<div class="bois"><h3>Anti-déco</h3><p>Si tu te déconnectes en plein combat, tu <b>meurs</b> et tu perds tes objets.</p></div>
+<div class="bois"><h3>Pas de fuite</h3><p>Pendant <b>15 s</b> après le dernier coup, aucune téléportation ne marche. Un compteur s'affiche à l'écran.</p></div>
+<div class="bois"><h3>Potions</h3><p>Les potions de Minecraft sont désactivées (alambic, boire, lancer). Les <a href="#pommes">pommes enchantées</a> les remplacent.</p></div>
+</div>
+</section>
+
+<section id="economie">
+<h2><img class="ic" src="/img/i_vendeur.png" width="48" height="48" alt="">Économie</h2>
+<div class="tw"><table>
+<tr><td><code>/money</code></td><td>Ton solde</td></tr>
+<tr><td><code>/pay &lt;joueur&gt; &lt;montant&gt;</code></td><td>Envoyer de l'argent</td></tr>
+<tr><td><code>/shop</code> (<b>K</b>)</td><td>Acheter/vendre au serveur</td></tr>
+<tr><td><code>/market</code> (<b>L</b>)</td><td>Entre joueurs : <code>/market vendre &lt;prix&gt;</code></td></tr>
+<tr><td><code>/daily</code></td><td>Récompense quotidienne</td></tr>
+<tr><td><code>/kit</code></td><td>Kits de métier</td></tr>
+<tr><td><code>/top &lt;argent|mineur|farmer|hunter&gt;</code></td><td>Classements</td></tr>
+</table></div>
+</section>
+</div>
+
+<div class="band foret" data-n="foret" style="--b:url(/img/b_terre.png)">
+<section id="commandes">
+<h2>Commandes</h2>
+<div class="tw"><table>
+<tr><td><code>/spawn</code></td><td>Retour au spawn</td></tr>
+<tr><td><code>/rtp</code></td><td>Tp aléatoire (5 max ; illimité dans les mines)</td></tr>
+<tr><td><code>/minage</code></td><td>Mine publique</td></tr>
+<tr><td><code>/dimension</code></td><td>Revenir de la dimension du <a href="#portail">Portail de Mine</a></td></tr>
+<tr><td><code>/farmland</code></td><td>La Farmland (Farmer niv. 5)</td></tr>
+<tr><td><code>/sethome</code> · <code>/home</code> · <code>/homes</code> · <code>/delhome</code></td><td>Homes (4 de base, plus selon ton <a href="#grades">grade</a>)</td></tr>
+<tr><td><code>/achathome</code></td><td>Un home de plus (5 achats max)</td></tr>
+<tr><td><code>/niveaux</code></td><td>Tes niveaux de métier</td></tr>
+<tr><td><code>/tpa</code> · <code>/tpahere</code> · <code>/tpaccept</code> · <code>/tpdeny</code></td><td>Téléportation entre joueurs</td></tr>
+<tr><td><code>/f</code> (<b>J</b>)</td><td>Ta <a href="#factions">faction</a></td></tr>
+<tr><td><code>/koth</code></td><td>L'événement KOTH</td></tr>
+<tr><td><code>/pass</code></td><td>Le pass de saison</td></tr>
+<tr><td><code>/box</code></td><td>Ouvrir tes box</td></tr>
+<tr><td><code>/boutique</code> ou <code>/grade</code></td><td>Acheter un grade</td></tr>
+<tr><td><code>/particules</code></td><td>Montrer ou cacher tes particules de grade</td></tr>
+<tr><td><code>/bug</code> · <code>/suggestion &lt;texte&gt;</code></td><td>Signaler un bug, proposer une idée</td></tr>
+<tr><td><code>/vote</code></td><td>Voter pour le serveur (pas encore ouvert)</td></tr>
+<tr><td><code>/reparer</code></td><td>Répare l'objet en main</td></tr>
+<tr><td><code>/aide</code></td><td>Aide en jeu</td></tr>
+</table></div>
+<p class="note"><b>Admin :</b> <code>/eco give|take|set</code>, <code>/shop reload</code>, <code>/pnjquete</code>, <code>/protection</code>, <code>/rtp reset</code>, <code>/clearlag</code>, <code>/farmoriaxp</code>, <code>/inspecter</code>, <code>/rollback</code>, <code>/evenement xp</code>, <code>/evenement quand</code>, <code>/koth set|start|stop|auto</code>, <code>/anticheat</code>, <code>/metierreset</code>, <code>/authreset</code>.</p>
+</section>
+
+<section id="touches">
+<h2>Touches et écrans</h2>
+<div class="tw"><table>
+<tr><th>Touche</th><th>Rôle</th></tr>
+<tr><td><code>J</code></td><td>Faction</td></tr>
+<tr><td><code>K</code></td><td>Shop</td></tr>
+<tr><td><code>L</code></td><td>Market</td></tr>
+<tr><td><code>B</code></td><td>Familier</td></tr>
+<tr><td><code>R</code> · <code>F</code></td><td>Compétences actives du familier</td></tr>
+<tr><td><code>V</code></td><td>Autoclick (Hunter 45)</td></tr>
+<tr><td><code>N</code></td><td>Nouveautés</td></tr>
+<tr><td><code>O</code></td><td>Lumière des champs</td></tr>
+<tr><td><code>H</code></td><td>Panneau d'XP</td></tr>
+<tr><td><code>G</code></td><td>Bordures de chunk</td></tr>
+<tr><td><code>Début</code></td><td>Déplacer et régler le HUD</td></tr>
+</table></div>
+<p class="note">Tout se change dans Options → Contrôles.</p>
+<h3 class="sh">Tous les onglets</h3>
+<p>À côté de l'inventaire, tu gardes <b>5 onglets</b> au choix. Au départ : Métiers, Quêtes, Pass, Shop et Market. Le 6e ouvre la liste complète, avec aussi Familier, Faction, Grades, Voter, Guide, Nouveautés et Réglages HUD. Clique sur <b>Affiché</b> ou <b>Caché</b> pour choisir. Si c'est plein, cache un onglet avant d'en afficher un autre.</p>
+<img class="shot" src="/img/onglets.jpg" width="1100" height="395" loading="lazy" alt="Le menu Tous les onglets">
+<h3 class="sh">Le nouveau style</h3>
+<p>Les écrans de Minecraft sont en bois ou en pierre moussue. Ceux du mod ont un décor qui change avec la vraie heure de la journée : matin, midi, coucher de soleil, nuit.</p>
+<img class="shot" src="/img/ecrans.jpg" width="1200" height="842" loading="lazy" alt="Les écrans de Minecraft en bois et mousse">
+</section>
+
+<section id="compte">
+<h2>Compte et homes</h2>
+<div class="grid"><div class="bois"><h3>Authentification</h3><p>Crée ton mot de passe : <code>/register &lt;mdp&gt; &lt;mdp&gt;</code>. Connexion : <code>/login &lt;mdp&gt;</code>. Changement : <code>/changepassword &lt;ancien&gt; &lt;nouveau&gt;</code>.</p></div>
+<div class="bois"><h3>Homes</h3><p>4 homes de base, jusqu'à 16 selon ton <a href="#grades">grade</a>, et 5 de plus à acheter avec <code>/achathome</code>.</p></div></div>
+</section>
+</div>
+
+<div class="band herbe" id="rien" hidden><section><h2>Rien trouvé</h2><p>Essaie un mot plus court, comme « pioche » ou « semoir ».</p></section></div>
+</main>
+</div>
+<footer><img src="/img/logo.png" width="585" height="116" alt="Farmoria"><p>farmoria.mine.fun</p><p><a href="/">Retour au site</a></p><p>Une question ? Contacte <b>Sam349b_</b></p></footer>
+<script>
+const RECIPES=[
+{cat:"minerais",name:"Bloc de minerai",note:"9 lingots → 1 bloc. (1 bloc → 9 lingots en inverse.) Vaut pour les 4 minerais.",rows:["III","III","III"],leg:{I:"Lingot (azurite / rubellite / obscurium / solarite)"}},
+{cat:"outils",name:"Épée",rows:["I","I","S"],leg:{I:"Lingot du minerai",S:"Bâton"}},
+{cat:"outils",name:"Pioche",rows:["III"," S "," S "],leg:{I:"Lingot du minerai",S:"Bâton"}},
+{cat:"outils",name:"Hache",rows:["II","IS"," S"],leg:{I:"Lingot du minerai",S:"Bâton"}},
+{cat:"outils",name:"Pelle",rows:["I","S","S"],leg:{I:"Lingot du minerai",S:"Bâton"}},
+{cat:"outils",name:"Houe",note:"Azurite, rubellite ou obscurium.",rows:["II"," S"," S"],leg:{I:"Lingot du minerai",S:"Bâton"}},
+{cat:"outils",name:"Marteau",note:"Casse en 3x3. Azurite et rubellite seulement, les autres se font au Grinder.",rows:["III","ISI"," S "],leg:{I:"Lingot du minerai",S:"Bâton"}},
+{cat:"armure",name:"Casque de voyage",rows:["TTT","L L",""],leg:{T:"Lingot azurite",L:"Cuir"}},
+{cat:"armure",name:"Plastron de voyage",rows:["T T","TFT","TFT"],leg:{T:"Lingot azurite",F:"Plume"}},
+{cat:"armure",name:"Jambières de voyage",rows:["TTT","T T","L L"],leg:{T:"Lingot azurite",L:"Cuir"}},
+{cat:"armure",name:"Bottes de voyage",rows:["T T","L L",""],leg:{T:"Lingot azurite",L:"Cuir"}},
+{cat:"pommes",name:"Pomme (niv. 1)",note:"Idem pour azurite / rubellite / obscurium.",rows:["III","IAI","III"],leg:{I:"Lingot du minerai",A:"Pomme"}},
+{cat:"pommes",name:"Pomme (niv. 2)",note:"Effet doublé. Idem pour les 3 minerais.",rows:["BBB","BAB","BBB"],leg:{B:"Bloc du minerai",A:"Pomme"}},
+{cat:"pommes",name:"Pomme Ultime",rows:["ABR","OGO","PBS"],leg:{A:"Bloc azurite",R:"Bloc rubellite",P:"Bloc obscurium",S:"Bloc solarite",B:"Obsidienne",O:"Obsidienne",G:"Pomme dorée enchantée"}},
+{cat:"sacs",name:"Sac Azurite (9)",rows:["CCC","CIC","CCC"],leg:{C:"Cuir",I:"Lingot azurite"}},
+{cat:"sacs",name:"Sac Rubellite (18)",rows:["RRR","RBR","RRR"],leg:{R:"Lingot rubellite",B:"Sac azurite"}},
+{cat:"sacs",name:"Sac Obscurium (27)",rows:["OOO","OBO","OOO"],leg:{O:"Lingot obscurium",B:"Sac rubellite"}},
+{cat:"sacs",name:"Sac Solarite (36)",rows:["SSS","SBS","SSS"],leg:{S:"Lingot solarite",B:"Sac obscurium"}},
+{cat:"portail",name:"Obsidienne de portail (×2)",rows:["OOO","OPO","OOO"],leg:{O:"Obsidienne",P:"Lingot obscurium"}},
+{cat:"portail",name:"Pupitre d'allumage",rows:["OOO"," S "," O "],leg:{O:"Obsidienne",S:"Bloc solarite"}},
+{cat:"objets",name:"Poubelle",rows:["III","IHI","III"],leg:{I:"Fer",H:"Entonnoir"}},
+{cat:"familier",name:"Œuf de familier",rows:["WRW","RER","WBW"],leg:{W:"Laine",R:"Lingot rubellite",E:"Œuf",B:"Os"}},
+{cat:"objets",name:"Aimant",rows:["IRI","ROR","IRI"],leg:{I:"Fer",R:"Redstone",O:"Lingot obscurium"}},
+{cat:"objets",name:"Pioche ascendante",note:"Fusionne les 3 pioches de minerai.",rows:["ABC"," O "," O "],leg:{A:"Pioche azurite",B:"Pioche rubellite",C:"Pioche obscurium",O:"Obsidienne"}},
+{cat:"objets",name:"Deltaplane",rows:["GGG","TST"," S "],leg:{G:"Verre",T:"Lingot azurite",S:"Bâton"}},
+{cat:"objets",name:"Élévateur",rows:["WWW","WEW","WWW"],leg:{W:"Laine",E:"Perle de l'Ender"}},
+{cat:"objets",name:"Boussole de hunter",rows:[" T ","TCT"," T "],leg:{T:"Lingot azurite",C:"Boussole"}},
+{cat:"objets",name:"Détecteur de spawner",rows:["ITI","TCT","ITI"],leg:{I:"Fer",T:"Lingot azurite",C:"Boussole"}},
+{cat:"objets",name:"Marteau de spawner",rows:["TOT","OSO"," S "],leg:{T:"Lingot azurite",O:"Obsidienne",S:"Bâton"}},
+{cat:"objets",name:"Spawner de ferme",rows:["BTB","TET","BTB"],leg:{B:"Barreaux de fer",T:"Lingot azurite",E:"Perle de l'Ender"}},
+{cat:"objets",name:"Vendeur portable",rows:["E","G","H"],leg:{E:"Émeraude",G:"Lingot d'or",H:"Entonnoir"}},
+{cat:"objets",name:"Capuche de l'Ombre",rows:["WOW","WPW",""],leg:{W:"Laine noire",O:"Lingot obscurium",P:"Perle de l'Ender"}},
+{cat:"minerais",name:"Lingot de réparation",note:"1 lingot redonne 9 pépites.",rows:["NNN","NNN","NNN"],leg:{N:"Pépite de réparation"}},
+{cat:"farm",name:"Totem de fertilité",note:"Farmer 50.",rows:["RHR","LEL","RHR"],leg:{R:"Lingot rubellite",H:"Botte de foin",L:"Bûche",E:"Émeraude"}},
+{cat:"farm",name:"Semoir",note:"Un par minerai : azurite, rubellite ou obscurium.",rows:["IWI"," S "," S "],leg:{I:"Lingot du minerai",W:"Graines de blé",S:"Bâton"}},
+{cat:"farm",name:"Cisaille à graines",note:"Farmer 20.",rows:["BSB","",""],leg:{B:"Bloc azurite",S:"Cisaille"}},
+{cat:"farm",name:"Engrais à graines",note:"Recette sans forme : 1 lingot d'azurite + 4 poudres d'os.",rows:["OO","OO","I"],leg:{O:"Poudre d'os",I:"Lingot azurite"}},
+{cat:"objets",name:"Talisman farmer",rows:["PWP","WDW","PWP"],leg:{P:"Lingot obscurium",W:"Blé",D:"Diamant"}},
+{cat:"objets",name:"Talisman hunter",rows:["PBP","BDB","PBP"],leg:{P:"Lingot obscurium",B:"Os",D:"Diamant"}},
+{cat:"objets",name:"Bloc de grotte (×2)",rows:["TAT","PEP","TAT"],leg:{T:"Lingot azurite",A:"Lingot rubellite",P:"Lingot obscurium",E:"Lingot solarite"}},
+{cat:"objets",name:"Baguette de construction",note:"Un niveau par minerai (I = lingot du minerai).",rows:[" II"," SI","S  "],leg:{I:"Lingot du minerai",S:"Bâton"}},
+{cat:"objets",name:"Guide (livre)",note:"Recette sans forme : livre + lingot d'azurite.",rows:["","LB",""],leg:{L:"Livre",B:"Lingot azurite"}},
+{cat:"modules",name:"Grinder",rows:["TNT","AFA","BPB"],leg:{T:"Lingot azurite",N:"Enclume",A:"Lingot rubellite",F:"Four",B:"Bloc de fer",P:"Lingot obscurium"}},
+{cat:"modules",name:"Patron de marteau",note:"Un par minerai.",rows:[" T ","TPT"," T "],leg:{T:"Lingot du minerai",P:"Papier"}},
+{cat:"modules",name:"Forge casing (×4)",rows:["ISI","STS","ISI"],leg:{I:"Fer",S:"Pierre taillée",T:"Lingot azurite"}},
+{cat:"modules",name:"Module F1",rows:[" D ","DTD"," D "],leg:{D:"Diamant",T:"Lingot azurite"}},
+{cat:"modules",name:"Module F2",rows:[" A ","AMA"," A "],leg:{A:"Lingot rubellite",M:"Module F1"}},
+{cat:"modules",name:"Module F3",rows:[" P ","PMP"," P "],leg:{P:"Lingot obscurium",M:"Module F2"}},
+{cat:"modules",name:"Module fonte",rows:[" B ","BFB"," B "],leg:{B:"Bâton de blaze",F:"Four"}},
+{cat:"modules",name:"Module vitesse",rows:[" S ","ROR"," S "],leg:{S:"Sucre",R:"Bloc de redstone",O:"Lingot obscurium"}},
+{cat:"rangement",name:"Tiroir simple",rows:["PPP"," C ","PPP"],leg:{P:"Planche",C:"Coffre"}},
+{cat:"rangement",name:"Tiroir quadruple (×2)",rows:["CPC","PPP","CPC"],leg:{C:"Coffre",P:"Planche"}},
+{cat:"rangement",name:"Amélioration de tiroir",note:"Un niveau par minerai.",rows:["SIS","IPI","SIS"],leg:{S:"Bâton",I:"Lingot du minerai",P:"Planche"}},
+{cat:"rangement",name:"Tiroir void (vide)",rows:["SOS","OEO","SOS"],leg:{S:"Bâton",O:"Obsidienne",E:"Perle de l'Ender"}},
+{cat:"rangement",name:"Clé de tiroir",rows:[" G","G ",""],leg:{G:"Lingot d'or"}},
+];
+const COL=[[/azurite/,'#2f74c0'],[/rubellite/,'#c43f7a'],[/obscurium/,'#6f5a9b'],[/solarite/,'#e0a52e'],[/réparation/,'#3fbf9a'],[/obsidienne|laine noire/,'#241a33'],[/diamant/,'#4fc6d8'],[/émeraude/,'#2fae57'],[/redstone/,'#c0392b'],[/\bor\b|dorée|blé|foin|blaze/,'#e6c23a'],[/\bfer\b|cisaille|enclume|entonnoir/,'#aab2b8'],[/bâton|planche|bûche|coffre|bois/,'#8a6a3a'],[/cuir|livre/,'#9c6b3f'],[/pomme/,'#c8342b'],[/laine|plume|œuf|\bos\b|poudre|sucre|papier|verre/,'#ece6d6'],[/ender/,'#1f7a68']];
+const col=n=>(COL.find(c=>c[0].test(n.toLowerCase()))||[0,'#77716a'])[1];
+const pion=(k,n)=>{const c=col(n),v=parseInt(c.slice(1),16),l=(v>>16)*.3+(v>>8&255)*.59+(v&255)*.11;return `<i style="background:${c};color:${l>140?'#33200f':'#fff'}">${k}</i>`};
+const carte=r=>{let g='',u=new Set;for(let y=0;y<3;y++)for(const k of (r.rows[y]||'').padEnd(3)){if(k!=' ')u.add(k);g+=k==' '?'<div></div>':`<div>${pion(k,r.leg[k])}</div>`}
+return `<div class="rec"><div class="rname">${r.name}</div>${r.note?`<div class="rnote">${r.note}</div>`:''}<div class="cg" aria-hidden="true">${g}</div><div class="leg">${[...u].map(k=>`<span>${pion(k,r.leg[k])}${r.leg[k]}</span>`).join('')}</div></div>`};
+document.querySelectorAll('.recs').forEach(c=>c.innerHTML=RECIPES.filter(r=>r.cat==c.dataset.cat).map(carte).join(''));
+const $=i=>document.getElementById(i),q=$('q'),nav=$('nav'),pan=document.querySelector('.panneau'),bands=[...document.querySelectorAll('.band[data-n]')],secs=[...document.querySelectorAll('section[id]')],links=[...nav.children];
+const net=t=>t.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'');
+const txt=new Map(secs.map(s=>[s,net(s.textContent)]));
+q.oninput=()=>{const v=net(q.value.trim());let prev='',n=0;secs.forEach((s,i)=>{const h=!!v&&!txt.get(s).includes(v);s.classList.toggle('hid',h);links.find(l=>l.hash=='#'+s.id).classList.toggle('hid',h);if(!h)n++});
+bands.forEach(b=>{const vide=!b.querySelector('section:not(.hid)');b.classList.toggle('hid',vide);if(vide)return;b.style.setProperty('--b',prev&&prev!=b.dataset.n?`url(/img/b_${prev}.png)`:'none');prev=b.dataset.n});$('rien').hidden=n>0;
+if(v&&document.querySelector('.wiki').getBoundingClientRect().top<0)document.querySelector('.wiki').scrollIntoView({behavior:'instant'})};
+const ouvre=o=>{pan.classList.toggle('ouvert',o);$('chap').setAttribute('aria-expanded',o)};
+$('chap').onclick=()=>ouvre(!pan.classList.contains('ouvert'));
+nav.onclick=e=>{if(e.target.hash)ouvre(false)};
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;links.forEach(l=>{const on=l.hash=='#'+e.target.id;l.classList.toggle('on',on);if(on&&!$('chap').offsetParent)nav.scrollTop=l.offsetTop-nav.offsetTop-nav.clientHeight/2})}),{rootMargin:'-15% 0px -80% 0px'});
+secs.forEach(s=>io.observe(s));
+</script>
+</body>
+</html>
