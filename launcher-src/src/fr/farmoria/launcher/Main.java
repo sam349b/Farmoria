@@ -19,7 +19,9 @@ public final class Main {
     public static void main(String[] args) {
         System.setProperty("awt.useSystemAAFontSettings", "on");
         System.setProperty("swing.aatext", "true");
-        System.setProperty("sun.java2d.uiScale.enabled", "true");
+        // même taille avec tous les Java : les récents suivent sinon l'agrandissement de Windows (125 %, 150 %...)
+        System.setProperty("sun.java2d.uiScale.enabled", "false");
+        System.setProperty("sun.java2d.uiScale", "1");
         final File dir = Config.gameDir();
         dir.mkdirs();
         // journal du launcher (utile en cas de souci)
